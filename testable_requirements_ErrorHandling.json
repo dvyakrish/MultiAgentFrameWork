@@ -1,0 +1,105 @@
+{
+  "query": "Error Handling",
+  "count": 5,
+  "requirements": [
+    {
+      "id": "FR-SC-01",
+      "requirement": [
+        {
+          "id": "FR-SC-01-TC001",
+          "actions": [],
+          "assertions": [
+            {
+              "check": "Verify expected behavior"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FR-NM-01",
+      "requirement": [
+        {
+          "id": "FR-NM-01-TC001",
+          "actions": [
+            {
+              "step": "Load /notification_message_rendered."
+            }
+          ],
+          "assertions": [
+            {
+              "check": "The page shall display heading “Notification Message”."
+            },
+            {
+              "check": "The page shall display a notification message above the heading,"
+            },
+            {
+              "check": "describing an outcome such as “Action successful” or “Action"
+            },
+            {
+              "check": "unsuccessful, please try again” (examples given)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NFR-UX-03",
+      "requirement": [
+        {
+          "id": "NFR-UX-03-TC001",
+          "actions": [],
+          "assertions": [
+            {
+              "check": "Verify expected behavior"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FR-FA-03",
+      "requirement": [
+        {
+          "id": "FR-FA-03-TC001",
+          "actions": [
+            {
+              "step": "Enter any username and/or password combination other than the known"
+            },
+            {
+              "step": "valid tomsmith / SuperSecretPassword!."
+            },
+            {
+              "step": "Click the “Login” button."
+            }
+          ],
+          "assertions": [
+            {
+              "check": "The system shall display an error message indicating that the information"
+            },
+            {
+              "check": "is wrong."
+            },
+            {
+              "check": "The system shall not navigate to the secure area page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NFR-R-01",
+      "requirement": [
+        {
+          "id": "NFR-R-01-TC001",
+          "actions": [],
+          "assertions": [
+            {
+              "check": "Verify expected behavior"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

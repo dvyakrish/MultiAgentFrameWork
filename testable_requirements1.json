@@ -1,0 +1,469 @@
+{
+  "requirements": [
+    {
+      "requirement_id": "FR-CB-01",
+      "test_name": "Display two checkboxes with labels.",
+      "preconditions": [
+        "User navigates to /checkboxes."
+      ],
+      "steps": [
+        "Load /checkboxes."
+      ],
+      "assertions": [
+        "The page shall display at least two checkbox input controls, labeled",
+        "\u201ccheckbox 1\u201d and \u201ccheckbox 2\u201d or equivalent nearby text."
+      ]
+    },
+    {
+      "requirement_id": "FR-CB-02",
+      "test_name": "Allow the user to toggle checkbox states.",
+      "preconditions": [
+        "/checkboxes is loaded and at least one checkbox is visible."
+      ],
+      "steps": [
+        "Click a checkbox."
+      ],
+      "assertions": [
+        "On click, the target checkbox shall toggle its checked/unchecked state",
+        "according to browser default behavior."
+      ]
+    },
+    {
+      "requirement_id": "FR-FA-01",
+      "test_name": "Display username and password fields with a Login button.",
+      "preconditions": [
+        "User navigates to /login."
+      ],
+      "steps": [
+        "Load /login."
+      ],
+      "assertions": [
+        "The page shall display a heading indicating it is a \u201cLogin Page\u201d.",
+        "The page shall display an input field labeled \u201cUsername\u201d.",
+        "The page shall display an input field labeled \u201cPassword\u201d.",
+        "The page shall display a \u201cLogin\u201d button."
+      ]
+    },
+    {
+      "requirement_id": "FR-FA-02",
+      "test_name": "Grant access to a secure area when valid credentials are provided.",
+      "preconditions": [
+        "/login is loaded."
+      ],
+      "steps": [
+        "Enter \u201ctomsmith\u201d in the Username field.",
+        "Enter \u201cSuperSecretPassword!\u201d in the Password field.",
+        "Click the \u201cLogin\u201d button."
+      ],
+      "assertions": [
+        "The system shall authenticate the user as successful when the username",
+        "is \u201ctomsmith\u201d and password is \u201cSuperSecretPassword!\u201d.",
+        "Upon success, the system shall navigate to a \u201csecure area\u201d page (e.g., via",
+        "URL change /secure or equivalent) that indicates successful login. (The",
+        "exact text on that page is inferred only as \u201csecure area\u201d from the source",
+        "and is not otherwise constrained.)"
+      ]
+    },
+    {
+      "requirement_id": "FR-FA-03",
+      "test_name": "Display error messages when login information is incorrect.",
+      "preconditions": [
+        "/login is loaded."
+      ],
+      "steps": [
+        "Enter any username and/or password combination other than the known",
+        "valid tomsmith / SuperSecretPassword!.",
+        "Click the \u201cLogin\u201d button."
+      ],
+      "assertions": [
+        "The system shall display an error message indicating that the information",
+        "is wrong.",
+        "The system shall not navigate to the secure area page."
+      ]
+    },
+    {
+      "requirement_id": "FR-DD-01",
+      "test_name": "Display a selectable dropdown list with two options.",
+      "preconditions": [
+        "User navigates to /dropdown."
+      ],
+      "steps": [
+        "Load /dropdown."
+      ],
+      "assertions": [
+        "The page shall display a descriptive heading \u201cDropdown List\u201d.",
+        "The page shall present a dropdown (select element) with a default prompt",
+        "\u201cPlease select an option\u201d or equivalent text.",
+        "The dropdown shall include at least \u201cOption 1\u201d and \u201cOption 2\u201d as",
+        "selectable options."
+      ]
+    },
+    {
+      "requirement_id": "FR-DD-02",
+      "test_name": "Allow the user to change the dropdown selection.",
+      "preconditions": [
+        "/dropdown is loaded, dropdown visible."
+      ],
+      "steps": [
+        "Click the dropdown and select an option (Option 1 or Option 2)."
+      ],
+      "assertions": [
+        "The dropdown\u2019s visible selection shall update to show the chosen option."
+      ]
+    },
+    {
+      "requirement_id": "FR-DC-01",
+      "test_name": "Provide an example page demonstrating asynchronous changes to elements such as checkboxes and input fields.",
+      "preconditions": [
+        "User navigates to /dynamic_controls."
+      ],
+      "steps": [
+        "Load /dynamic_controls."
+      ],
+      "assertions": [
+        "The page shall display descriptive text explaining that elements are",
+        "changed asynchronously.",
+        "The page shall display at least one control (such as a checkbox or input",
+        "field) that may be dynamically enabled, disabled, added, or removed after",
+        "user actions."
+      ]
+    },
+    {
+      "requirement_id": "FR-DL-01",
+      "test_name": "Present two separate examples of dynamically loaded page elements.",
+      "preconditions": [
+        "User navigates to /dynamic_loading."
+      ],
+      "steps": [
+        "Load /dynamic_loading."
+      ],
+      "assertions": [
+        "The page shall display heading \u201cDynamically Loaded Page Elements\u201d.",
+        "The page shall provide two example links or sections:",
+        "Example 1: Element on page that is hidden.",
+        "Example 2: Element rendered after the fact."
+      ]
+    },
+    {
+      "requirement_id": "FR-UP-01",
+      "test_name": "Provide a file selection and upload capability.",
+      "preconditions": [
+        "User navigates to /upload."
+      ],
+      "steps": [
+        "Load /upload."
+      ],
+      "assertions": [
+        "The page shall display heading \u201cFile Uploader\u201d.",
+        "The page shall display a file input control allowing the user to choose a",
+        "file from their system.",
+        "The page shall display an \u201cUpload\u201d button to initiate upload.",
+        "The page may present a drag-and-drop area for file selection per the",
+        "descriptive text."
+      ]
+    },
+    {
+      "requirement_id": "FR-UP-02",
+      "test_name": "Allow the user to upload a file and display confirmation.",
+      "preconditions": [
+        "/upload is loaded.",
+        "The user has selected a file using the file input or drag-and-drop."
+      ],
+      "steps": [
+        "Click the \u201cUpload\u201d button."
+      ],
+      "assertions": [
+        "The system shall accept the selected file and navigate to or update the",
+        "page to reflect that the file has been uploaded (confirmation text behavior",
+        "is inferred from typical uploader patterns but not explicitly described in",
+        "the snippet; only that user is instructed to click upload)."
+      ]
+    },
+    {
+      "requirement_id": "FR-JA-01",
+      "test_name": "Present buttons that trigger different types of JavaScript dialogs.",
+      "preconditions": [
+        "User navigates to /javascript_alerts."
+      ],
+      "steps": [
+        "Load /javascript_alerts."
+      ],
+      "assertions": [
+        "The page shall display heading \u201cJavaScript Alerts\u201d.",
+        "The page shall display three clickable controls, labeled:",
+        "\u201cClick for JS Alert\u201d",
+        "\u201cClick for JS Confirm\u201d",
+        "\u201cClick for JS Prompt\u201d",
+        "The page shall display a \u201cResult:\u201d label where outcome text may appear."
+      ]
+    },
+    {
+      "requirement_id": "FR-JA-02",
+      "test_name": "Trigger a simple JavaScript alert.",
+      "preconditions": [
+        "/javascript_alerts is loaded."
+      ],
+      "steps": [
+        "Click the \u201cClick for JS Alert\u201d button."
+      ],
+      "assertions": [
+        "The browser shall display a JavaScript alert dialog. (Exact text in the dialog",
+        "is not visible in the HTML; only that the button is intended to show an",
+        "alert.)"
+      ]
+    },
+    {
+      "requirement_id": "FR-JA-03",
+      "test_name": "Trigger a confirm and a prompt dialog respectively.",
+      "preconditions": [
+        "/javascript_alerts is loaded."
+      ],
+      "steps": [
+        "Click \u201cClick for JS Confirm\u201d.",
+        "Click \u201cClick for JS Prompt\u201d."
+      ],
+      "assertions": [
+        "Clicking \u201cClick for JS Confirm\u201d shall display a JavaScript confirm dialog.",
+        "Clicking \u201cClick for JS Prompt\u201d shall display a JavaScript prompt dialog.",
+        "The \u201cResult:\u201d area may update to reflect user actions; specific text not",
+        "constrained by source."
+      ]
+    },
+    {
+      "requirement_id": "FR-DDP-01",
+      "test_name": "Display a drag-and-drop area with draggable targets.",
+      "preconditions": [
+        "User navigates to /drag_and_drop."
+      ],
+      "steps": [
+        "Load /drag_and_drop."
+      ],
+      "assertions": [
+        "The page shall include a region that visually suggests drag-and-drop",
+        "functionality."
+      ]
+    },
+    {
+      "requirement_id": "FR-TB-01",
+      "test_name": "Display at least two table examples with user data.",
+      "preconditions": [
+        "User navigates to /tables."
+      ],
+      "steps": [
+        "Load /tables."
+      ],
+      "assertions": [
+        "The page shall display heading \u201cData Tables\u201d.",
+        "The page shall describe \u201cExample 1\u201d and \u201cExample 2\u201d.",
+        "Each example shall render a table with the following column headers:",
+        "Last Name",
+        "First Name",
+        "Due",
+        "Web Site",
+        "Action",
+        "Each table shall include at least the rows shown in the HTML snippet",
+        "(Smith, Bach, Doe, Conway, etc.) with associated values."
+      ]
+    },
+    {
+      "requirement_id": "FR-TB-02",
+      "test_name": "Provide \u201cedit\u201d and \u201cdelete\u201d action controls in each row.",
+      "preconditions": [
+        "/tables is loaded."
+      ],
+      "steps": [
+        "View any table row in Example 1 or Example 2."
+      ],
+      "assertions": [
+        "Each row shall include an \u201cedit\u201d and a \u201cdelete\u201d action in the Action",
+        "column."
+      ]
+    },
+    {
+      "requirement_id": "FR-NM-01",
+      "test_name": "Display a notification message above the heading.",
+      "preconditions": [
+        "User navigates to /notification_message_rendered."
+      ],
+      "steps": [
+        "Load /notification_message_rendered."
+      ],
+      "assertions": [
+        "The page shall display heading \u201cNotification Message\u201d.",
+        "The page shall display a notification message above the heading,",
+        "describing an outcome such as \u201cAction successful\u201d or \u201cAction",
+        "unsuccessful, please try again\u201d (examples given)."
+      ]
+    },
+    {
+      "requirement_id": "FR-NM-02",
+      "test_name": "Allow the user to load a new notification message.",
+      "preconditions": [
+        "/notification_message_rendered is loaded."
+      ],
+      "steps": [
+        "Click the link labeled \u201cClick here to load a new message.\u201d"
+      ],
+      "assertions": [
+        "On each click, the system shall display a new notification message (text",
+        "potentially different from previous message)."
+      ]
+    },
+    {
+      "requirement_id": "FR-EA-01",
+      "test_name": "Automatically display an advertisement modal when the page loads.",
+      "preconditions": [
+        "User navigates to /entry_ad for the first time or when the ad is",
+        "enabled."
+      ],
+      "steps": [
+        "Load /entry_ad."
+      ],
+      "assertions": [
+        "On page load, the system shall display an advertisement (modal or",
+        "overlay) on the page."
+      ]
+    },
+    {
+      "requirement_id": "FR-EA-02",
+      "test_name": "Allow the user to close the ad and suppress it on subsequent page loads.",
+      "preconditions": [
+        "Ad is visible on /entry_ad."
+      ],
+      "steps": [
+        "Click the \u201cClose\u201d control associated with the ad.",
+        "Reload or revisit /entry_ad."
+      ],
+      "assertions": [
+        "The ad shall be dismissed from view once \u201cClose\u201d is clicked.",
+        "On subsequent page loads, the ad shall not appear (as long as the setting",
+        "remains active)."
+      ]
+    },
+    {
+      "requirement_id": "FR-EA-03",
+      "test_name": "Allow the user to re-enable the ad.",
+      "preconditions": [
+        "Ad has been previously closed and is not currently shown."
+      ],
+      "steps": [
+        "Click the link or control labeled \u201cclick here\u201d associated with \u201cTo re-enable",
+        "it, click here.\u201d"
+      ],
+      "assertions": [
+        "After re-enabling, subsequent visits to /entry_ad shall again display the ad",
+        "on page load."
+      ]
+    },
+    {
+      "requirement_id": "FR-TY-01",
+      "test_name": "Randomly include or exclude a typo in the displayed text on page load.",
+      "preconditions": [
+        "User navigates to /typos."
+      ],
+      "steps": [
+        "Load /typos.",
+        "Optionally refresh the page multiple times."
+      ],
+      "assertions": [
+        "The page shall display descriptive text explaining that a typo may appear",
+        "randomly.",
+        "On some page loads, at least one word or punctuation shall be incorrect",
+        "(e.g., \u201cwon,t\u201d).",
+        "On other loads, the text may render without such typo."
+      ]
+    },
+    {
+      "requirement_id": "FR-ARE-01",
+      "test_name": "Render a button for dynamically adding elements.",
+      "preconditions": [
+        "User navigates to /add_remove_elements/."
+      ],
+      "steps": [
+        "Load /add_remove_elements/."
+      ],
+      "assertions": [
+        "The page shall display heading \u201cAdd/Remove Elements\u201d.",
+        "The page shall display a button labeled \u201cAdd Element\u201d."
+      ]
+    },
+    {
+      "requirement_id": "FR-ARE-02",
+      "test_name": "Add a new element to the page when the \u201cAdd Element\u201d button is clicked.",
+      "preconditions": [
+        "/add_remove_elements/ is loaded."
+      ],
+      "steps": [
+        "Click \u201cAdd Element\u201d."
+      ],
+      "assertions": [
+        "On each click, the system shall add a new button or UI element",
+        "(commonly \u201cDelete\u201d in this example, although label not shown in snippet;",
+        "exact label is not constrained)."
+      ]
+    },
+    {
+      "requirement_id": "FR-ARE-03",
+      "test_name": "Allow removal of dynamically added elements.",
+      "preconditions": [
+        "At least one dynamically added element is present."
+      ],
+      "steps": [
+        "Click the control associated with each dynamically added element",
+        "(commonly a Delete button)."
+      ],
+      "assertions": [
+        "The clicked element shall be removed from the DOM and no longer be",
+        "visible."
+      ]
+    },
+    {
+      "requirement_id": "FR-DE-01",
+      "test_name": "On each page load, certain page elements may appear or disappear.",
+      "preconditions": [
+        "User navigates to /disappearing_elements."
+      ],
+      "steps": [
+        "Load the page multiple times (including refresh)."
+      ],
+      "assertions": [
+        "The page shall display descriptive text explaining elements may",
+        "disappear/reappear on each load.",
+        "On some loads, certain menu items or elements shall be visible; on other",
+        "loads, at least one of them shall not be present."
+      ]
+    },
+    {
+      "requirement_id": "FR-HV-01",
+      "test_name": "Display multiple user images with hidden details revealed on hover.",
+      "preconditions": [
+        "User navigates to /hovers."
+      ],
+      "steps": [
+        "Load /hovers."
+      ],
+      "assertions": [
+        "The page shall display a heading \u201cHovers\u201d.",
+        "The page shall display at least three user images.",
+        "Each user image shall be associated with a set of hidden details:",
+        "name: user1 (or user2, user3)",
+        "A link labeled \u201cView profile\u201d"
+      ]
+    },
+    {
+      "requirement_id": "FR-HV-02",
+      "test_name": "Reveal user details when hovering over each image.",
+      "preconditions": [
+        "/hovers loaded, images visible."
+      ],
+      "steps": [
+        "Move the mouse pointer over an image."
+      ],
+      "assertions": [
+        "While hovering over an image, the corresponding user\u2019s name and \u201cView",
+        "profile\u201d link shall be visible.",
+        "When the mouse leaves the image area, the details may be hidden again."
+      ]
+    }
+  ]
+}

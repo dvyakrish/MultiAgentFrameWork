@@ -1,0 +1,1095 @@
+{
+  "requirements": [
+    {
+      "requirement_id": "FR-G-01",
+      "description": "Display a list of links to all available example pages.",
+      "preconditions": [
+        "User accesses https://the-internet.herokuapp.com/."
+      ],
+      "user_actions": [
+        "Load the root URL.",
+        "Expected System Behavior:",
+        "The page shall display a heading \u201cWelcome to the-internet\u201d and a",
+        "subheading \u201cAvailable Examples\u201d.",
+        "The page shall present a vertical list of example names, each rendered as",
+        "a hyperlink.",
+        "Each hyperlink text shall match the example name (e.g., \u201cCheckboxes\u201d,",
+        "\u201cFile Upload\u201d, \u201cTypos\u201d)."
+      ],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-G-01 Display a list of links to all available example pages. Load the root URL. Expected System Behavior: The page shall display a heading \u201cWelcome to the-internet\u201d and a subheading \u201cAvailable Examples\u201d. The page shall present a vertical list of example names, each rendered as a hyperlink. Each hyperlink text shall match the example name (e.g., \u201cCheckboxes\u201d, \u201cFile Upload\u201d, \u201cTypos\u201d). "
+    },
+    {
+      "requirement_id": "FR-G-02",
+      "description": "Provide a consistent footer section attributing the site to Elemental Selenium on most example pages.",
+      "preconditions": [
+        "User navigates to an example page",
+        "(e.g., /checkboxes, /upload, /dropdown, /inputs, /download)."
+      ],
+      "user_actions": [
+        "Scroll to the bottom of the example page.",
+        "Expected System Behavior:",
+        "The page shall display a footer containing the text \u201cPowered by Elemental",
+        "Selenium\u201d."
+      ],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-G-02 Provide a consistent footer section attributing the site to Elemental Selenium on most example pages. Scroll to the bottom of the example page. Expected System Behavior: The page shall display a footer containing the text \u201cPowered by Elemental Selenium\u201d. "
+    },
+    {
+      "requirement_id": "FR-CB-01",
+      "description": "Display two checkboxes with labels.",
+      "preconditions": [
+        "User navigates to /checkboxes."
+      ],
+      "user_actions": [
+        "Load /checkboxes."
+      ],
+      "expected_behavior": [
+        "The page shall display at least two checkbox input controls, labeled",
+        "\u201ccheckbox 1\u201d and \u201ccheckbox 2\u201d or equivalent nearby text."
+      ],
+      "validation_error_handling": [],
+      "content": "FR-CB-01 Display two checkboxes with labels. Load /checkboxes. The page shall display at least two checkbox input controls, labeled \u201ccheckbox 1\u201d and \u201ccheckbox 2\u201d or equivalent nearby text."
+    },
+    {
+      "requirement_id": "FR-CB-02",
+      "description": "Allow the user to toggle checkbox states.",
+      "preconditions": [
+        "/checkboxes is loaded and at least one checkbox is visible."
+      ],
+      "user_actions": [
+        "Click a checkbox."
+      ],
+      "expected_behavior": [
+        "On click, the target checkbox shall toggle its checked/unchecked state",
+        "according to browser default behavior."
+      ],
+      "validation_error_handling": [],
+      "content": "FR-CB-02 Allow the user to toggle checkbox states. Click a checkbox. On click, the target checkbox shall toggle its checked/unchecked state according to browser default behavior."
+    },
+    {
+      "requirement_id": "FR-FA-01",
+      "description": "Display username and password fields with a Login button.",
+      "preconditions": [
+        "User navigates to /login."
+      ],
+      "user_actions": [
+        "Load /login."
+      ],
+      "expected_behavior": [
+        "The page shall display a heading indicating it is a \u201cLogin Page\u201d.",
+        "The page shall display an input field labeled \u201cUsername\u201d.",
+        "The page shall display an input field labeled \u201cPassword\u201d.",
+        "The page shall display a \u201cLogin\u201d button."
+      ],
+      "validation_error_handling": [],
+      "content": "FR-FA-01 Display username and password fields with a Login button. Load /login. The page shall display a heading indicating it is a \u201cLogin Page\u201d. The page shall display an input field labeled \u201cUsername\u201d. The page shall display an input field labeled \u201cPassword\u201d. The page shall display a \u201cLogin\u201d button."
+    },
+    {
+      "requirement_id": "FR-FA-02",
+      "description": "Grant access to a secure area when valid credentials are provided.",
+      "preconditions": [
+        "/login is loaded."
+      ],
+      "user_actions": [
+        "Enter \u201ctomsmith\u201d in the Username field.",
+        "Enter \u201cSuperSecretPassword!\u201d in the Password field.",
+        "Click the \u201cLogin\u201d button."
+      ],
+      "expected_behavior": [
+        "The system shall authenticate the user as successful when the username",
+        "is \u201ctomsmith\u201d and password is \u201cSuperSecretPassword!\u201d.",
+        "Upon success, the system shall navigate to a \u201csecure area\u201d page (e.g., via",
+        "URL change /secure or equivalent) that indicates successful login. (The",
+        "exact text on that page is inferred only as \u201csecure area\u201d from the source",
+        "and is not otherwise constrained.)"
+      ],
+      "validation_error_handling": [],
+      "content": "FR-FA-02 Grant access to a secure area when valid credentials are provided. Enter \u201ctomsmith\u201d in the Username field. Enter \u201cSuperSecretPassword!\u201d in the Password field. Click the \u201cLogin\u201d button. The system shall authenticate the user as successful when the username is \u201ctomsmith\u201d and password is \u201cSuperSecretPassword!\u201d. Upon success, the system shall navigate to a \u201csecure area\u201d page (e.g., via URL change /secure or equivalent) that indicates successful login. (The exact text on that page is inferred only as \u201csecure area\u201d from the source and is not otherwise constrained.)"
+    },
+    {
+      "requirement_id": "FR-FA-03",
+      "description": "Display error messages when login information is incorrect.",
+      "preconditions": [
+        "/login is loaded."
+      ],
+      "user_actions": [
+        "Enter any username and/or password combination other than the known",
+        "valid tomsmith / SuperSecretPassword!.",
+        "Click the \u201cLogin\u201d button."
+      ],
+      "expected_behavior": [
+        "The system shall display an error message indicating that the information",
+        "is wrong.",
+        "The system shall not navigate to the secure area page."
+      ],
+      "validation_error_handling": [],
+      "content": "FR-FA-03 Display error messages when login information is incorrect. Enter any username and/or password combination other than the known valid tomsmith / SuperSecretPassword!. Click the \u201cLogin\u201d button. The system shall display an error message indicating that the information is wrong. The system shall not navigate to the secure area page."
+    },
+    {
+      "requirement_id": "FR-DD-01",
+      "description": "Display a selectable dropdown list with two options.",
+      "preconditions": [
+        "User navigates to /dropdown."
+      ],
+      "user_actions": [
+        "Load /dropdown."
+      ],
+      "expected_behavior": [
+        "The page shall display a descriptive heading \u201cDropdown List\u201d.",
+        "The page shall present a dropdown (select element) with a default prompt",
+        "\u201cPlease select an option\u201d or equivalent text.",
+        "The dropdown shall include at least \u201cOption 1\u201d and \u201cOption 2\u201d as",
+        "selectable options."
+      ],
+      "validation_error_handling": [],
+      "content": "FR-DD-01 Display a selectable dropdown list with two options. Load /dropdown. The page shall display a descriptive heading \u201cDropdown List\u201d. The page shall present a dropdown (select element) with a default prompt \u201cPlease select an option\u201d or equivalent text. The dropdown shall include at least \u201cOption 1\u201d and \u201cOption 2\u201d as selectable options."
+    },
+    {
+      "requirement_id": "FR-DD-02",
+      "description": "Allow the user to change the dropdown selection.",
+      "preconditions": [
+        "/dropdown is loaded, dropdown visible."
+      ],
+      "user_actions": [
+        "Click the dropdown and select an option (Option 1 or Option 2)."
+      ],
+      "expected_behavior": [
+        "The dropdown\u2019s visible selection shall update to show the chosen option."
+      ],
+      "validation_error_handling": [],
+      "content": "FR-DD-02 Allow the user to change the dropdown selection. Click the dropdown and select an option (Option 1 or Option 2). The dropdown\u2019s visible selection shall update to show the chosen option."
+    },
+    {
+      "requirement_id": "FR-DC-01",
+      "description": "Provide an example page demonstrating asynchronous changes to elements such as checkboxes and input fields.",
+      "preconditions": [
+        "User navigates to /dynamic_controls."
+      ],
+      "user_actions": [
+        "Load /dynamic_controls."
+      ],
+      "expected_behavior": [
+        "The page shall display descriptive text explaining that elements are",
+        "changed asynchronously.",
+        "The page shall display at least one control (such as a checkbox or input",
+        "field) that may be dynamically enabled, disabled, added, or removed after",
+        "user actions."
+      ],
+      "validation_error_handling": [],
+      "content": "FR-DC-01 Provide an example page demonstrating asynchronous changes to elements such as checkboxes and input fields. Load /dynamic_controls. The page shall display descriptive text explaining that elements are changed asynchronously. The page shall display at least one control (such as a checkbox or input field) that may be dynamically enabled, disabled, added, or removed after user actions."
+    },
+    {
+      "requirement_id": "FR-DL-01",
+      "description": "Present two separate examples of dynamically loaded page elements.",
+      "preconditions": [
+        "User navigates to /dynamic_loading."
+      ],
+      "user_actions": [
+        "Load /dynamic_loading."
+      ],
+      "expected_behavior": [
+        "The page shall display heading \u201cDynamically Loaded Page Elements\u201d.",
+        "The page shall provide two example links or sections:",
+        "Example 1: Element on page that is hidden.",
+        "Example 2: Element rendered after the fact."
+      ],
+      "validation_error_handling": [],
+      "content": "FR-DL-01 Present two separate examples of dynamically loaded page elements. Load /dynamic_loading. The page shall display heading \u201cDynamically Loaded Page Elements\u201d. The page shall provide two example links or sections: Example 1: Element on page that is hidden. Example 2: Element rendered after the fact."
+    },
+    {
+      "requirement_id": "FR-UP-01",
+      "description": "Provide a file selection and upload capability.",
+      "preconditions": [
+        "User navigates to /upload."
+      ],
+      "user_actions": [
+        "Load /upload."
+      ],
+      "expected_behavior": [
+        "The page shall display heading \u201cFile Uploader\u201d.",
+        "The page shall display a file input control allowing the user to choose a",
+        "file from their system.",
+        "The page shall display an \u201cUpload\u201d button to initiate upload.",
+        "The page may present a drag-and-drop area for file selection per the",
+        "descriptive text."
+      ],
+      "validation_error_handling": [],
+      "content": "FR-UP-01 Provide a file selection and upload capability. Load /upload. The page shall display heading \u201cFile Uploader\u201d. The page shall display a file input control allowing the user to choose a file from their system. The page shall display an \u201cUpload\u201d button to initiate upload. The page may present a drag-and-drop area for file selection per the descriptive text."
+    },
+    {
+      "requirement_id": "FR-UP-02",
+      "description": "Allow the user to upload a file and display confirmation.",
+      "preconditions": [
+        "/upload is loaded.",
+        "The user has selected a file using the file input or drag-and-drop."
+      ],
+      "user_actions": [
+        "Click the \u201cUpload\u201d button."
+      ],
+      "expected_behavior": [
+        "The system shall accept the selected file and navigate to or update the",
+        "page to reflect that the file has been uploaded (confirmation text behavior",
+        "is inferred from typical uploader patterns but not explicitly described in",
+        "the snippet; only that user is instructed to click upload)."
+      ],
+      "validation_error_handling": [],
+      "content": "FR-UP-02 Allow the user to upload a file and display confirmation. Click the \u201cUpload\u201d button. The system shall accept the selected file and navigate to or update the page to reflect that the file has been uploaded (confirmation text behavior is inferred from typical uploader patterns but not explicitly described in the snippet; only that user is instructed to click upload)."
+    },
+    {
+      "requirement_id": "FR-JA-01",
+      "description": "Present buttons that trigger different types of JavaScript dialogs.",
+      "preconditions": [
+        "User navigates to /javascript_alerts."
+      ],
+      "user_actions": [
+        "Load /javascript_alerts."
+      ],
+      "expected_behavior": [
+        "The page shall display heading \u201cJavaScript Alerts\u201d.",
+        "The page shall display three clickable controls, labeled:",
+        "\u201cClick for JS Alert\u201d",
+        "\u201cClick for JS Confirm\u201d",
+        "\u201cClick for JS Prompt\u201d",
+        "The page shall display a \u201cResult:\u201d label where outcome text may appear."
+      ],
+      "validation_error_handling": [],
+      "content": "FR-JA-01 Present buttons that trigger different types of JavaScript dialogs. Load /javascript_alerts. The page shall display heading \u201cJavaScript Alerts\u201d. The page shall display three clickable controls, labeled: \u201cClick for JS Alert\u201d \u201cClick for JS Confirm\u201d \u201cClick for JS Prompt\u201d The page shall display a \u201cResult:\u201d label where outcome text may appear."
+    },
+    {
+      "requirement_id": "FR-JA-02",
+      "description": "Trigger a simple JavaScript alert.",
+      "preconditions": [
+        "/javascript_alerts is loaded."
+      ],
+      "user_actions": [
+        "Click the \u201cClick for JS Alert\u201d button."
+      ],
+      "expected_behavior": [
+        "The browser shall display a JavaScript alert dialog. (Exact text in the dialog",
+        "is not visible in the HTML; only that the button is intended to show an",
+        "alert.)"
+      ],
+      "validation_error_handling": [],
+      "content": "FR-JA-02 Trigger a simple JavaScript alert. Click the \u201cClick for JS Alert\u201d button. The browser shall display a JavaScript alert dialog. (Exact text in the dialog is not visible in the HTML; only that the button is intended to show an alert.)"
+    },
+    {
+      "requirement_id": "FR-JA-03",
+      "description": "Trigger a confirm and a prompt dialog respectively.",
+      "preconditions": [
+        "/javascript_alerts is loaded."
+      ],
+      "user_actions": [
+        "Click \u201cClick for JS Confirm\u201d.",
+        "Click \u201cClick for JS Prompt\u201d."
+      ],
+      "expected_behavior": [
+        "Clicking \u201cClick for JS Confirm\u201d shall display a JavaScript confirm dialog.",
+        "Clicking \u201cClick for JS Prompt\u201d shall display a JavaScript prompt dialog.",
+        "The \u201cResult:\u201d area may update to reflect user actions; specific text not",
+        "constrained by source."
+      ],
+      "validation_error_handling": [],
+      "content": "FR-JA-03 Trigger a confirm and a prompt dialog respectively. Click \u201cClick for JS Confirm\u201d. Click \u201cClick for JS Prompt\u201d. Clicking \u201cClick for JS Confirm\u201d shall display a JavaScript confirm dialog. Clicking \u201cClick for JS Prompt\u201d shall display a JavaScript prompt dialog. The \u201cResult:\u201d area may update to reflect user actions; specific text not constrained by source."
+    },
+    {
+      "requirement_id": "FR-DDP-01",
+      "description": "Display a drag-and-drop area with draggable targets.",
+      "preconditions": [
+        "User navigates to /drag_and_drop."
+      ],
+      "user_actions": [
+        "Load /drag_and_drop."
+      ],
+      "expected_behavior": [
+        "The page shall include a region that visually suggests drag-and-drop",
+        "functionality."
+      ],
+      "validation_error_handling": [],
+      "content": "FR-DDP-01 Display a drag-and-drop area with draggable targets. Load /drag_and_drop. The page shall include a region that visually suggests drag-and-drop functionality."
+    },
+    {
+      "requirement_id": "FR-TB-01",
+      "description": "Display at least two table examples with user data.",
+      "preconditions": [
+        "User navigates to /tables."
+      ],
+      "user_actions": [
+        "Load /tables."
+      ],
+      "expected_behavior": [
+        "The page shall display heading \u201cData Tables\u201d.",
+        "The page shall describe \u201cExample 1\u201d and \u201cExample 2\u201d.",
+        "Each example shall render a table with the following column headers:",
+        "Last Name",
+        "First Name",
+        "Due",
+        "Web Site",
+        "Action",
+        "Each table shall include at least the rows shown in the HTML snippet",
+        "(Smith, Bach, Doe, Conway, etc.) with associated values."
+      ],
+      "validation_error_handling": [],
+      "content": "FR-TB-01 Display at least two table examples with user data. Load /tables. The page shall display heading \u201cData Tables\u201d. The page shall describe \u201cExample 1\u201d and \u201cExample 2\u201d. Each example shall render a table with the following column headers: Last Name First Name Due Web Site Action Each table shall include at least the rows shown in the HTML snippet (Smith, Bach, Doe, Conway, etc.) with associated values."
+    },
+    {
+      "requirement_id": "FR-TB-02",
+      "description": "Provide \u201cedit\u201d and \u201cdelete\u201d action controls in each row.",
+      "preconditions": [
+        "/tables is loaded."
+      ],
+      "user_actions": [
+        "View any table row in Example 1 or Example 2."
+      ],
+      "expected_behavior": [
+        "Each row shall include an \u201cedit\u201d and a \u201cdelete\u201d action in the Action",
+        "column."
+      ],
+      "validation_error_handling": [],
+      "content": "FR-TB-02 Provide \u201cedit\u201d and \u201cdelete\u201d action controls in each row. View any table row in Example 1 or Example 2. Each row shall include an \u201cedit\u201d and a \u201cdelete\u201d action in the Action column."
+    },
+    {
+      "requirement_id": "FR-NM-01",
+      "description": "Display a notification message above the heading.",
+      "preconditions": [
+        "User navigates to /notification_message_rendered."
+      ],
+      "user_actions": [
+        "Load /notification_message_rendered."
+      ],
+      "expected_behavior": [
+        "The page shall display heading \u201cNotification Message\u201d.",
+        "The page shall display a notification message above the heading,",
+        "describing an outcome such as \u201cAction successful\u201d or \u201cAction",
+        "unsuccessful, please try again\u201d (examples given)."
+      ],
+      "validation_error_handling": [],
+      "content": "FR-NM-01 Display a notification message above the heading. Load /notification_message_rendered. The page shall display heading \u201cNotification Message\u201d. The page shall display a notification message above the heading, describing an outcome such as \u201cAction successful\u201d or \u201cAction unsuccessful, please try again\u201d (examples given)."
+    },
+    {
+      "requirement_id": "FR-NM-02",
+      "description": "Allow the user to load a new notification message.",
+      "preconditions": [
+        "/notification_message_rendered is loaded."
+      ],
+      "user_actions": [
+        "Click the link labeled \u201cClick here to load a new message.\u201d"
+      ],
+      "expected_behavior": [
+        "On each click, the system shall display a new notification message (text",
+        "potentially different from previous message)."
+      ],
+      "validation_error_handling": [],
+      "content": "FR-NM-02 Allow the user to load a new notification message. Click the link labeled \u201cClick here to load a new message.\u201d On each click, the system shall display a new notification message (text potentially different from previous message)."
+    },
+    {
+      "requirement_id": "FR-EA-01",
+      "description": "Automatically display an advertisement modal when the page loads.",
+      "preconditions": [
+        "User navigates to /entry_ad for the first time or when the ad is",
+        "enabled."
+      ],
+      "user_actions": [
+        "Load /entry_ad."
+      ],
+      "expected_behavior": [
+        "On page load, the system shall display an advertisement (modal or",
+        "overlay) on the page."
+      ],
+      "validation_error_handling": [],
+      "content": "FR-EA-01 Automatically display an advertisement modal when the page loads. Load /entry_ad. On page load, the system shall display an advertisement (modal or overlay) on the page."
+    },
+    {
+      "requirement_id": "FR-EA-02",
+      "description": "Allow the user to close the ad and suppress it on subsequent page loads.",
+      "preconditions": [
+        "Ad is visible on /entry_ad."
+      ],
+      "user_actions": [
+        "Click the \u201cClose\u201d control associated with the ad.",
+        "Reload or revisit /entry_ad."
+      ],
+      "expected_behavior": [
+        "The ad shall be dismissed from view once \u201cClose\u201d is clicked.",
+        "On subsequent page loads, the ad shall not appear (as long as the setting",
+        "remains active)."
+      ],
+      "validation_error_handling": [],
+      "content": "FR-EA-02 Allow the user to close the ad and suppress it on subsequent page loads. Click the \u201cClose\u201d control associated with the ad. Reload or revisit /entry_ad. The ad shall be dismissed from view once \u201cClose\u201d is clicked. On subsequent page loads, the ad shall not appear (as long as the setting remains active)."
+    },
+    {
+      "requirement_id": "FR-EA-03",
+      "description": "Allow the user to re-enable the ad.",
+      "preconditions": [
+        "Ad has been previously closed and is not currently shown."
+      ],
+      "user_actions": [
+        "Click the link or control labeled \u201cclick here\u201d associated with \u201cTo re-enable",
+        "it, click here.\u201d"
+      ],
+      "expected_behavior": [
+        "After re-enabling, subsequent visits to /entry_ad shall again display the ad",
+        "on page load."
+      ],
+      "validation_error_handling": [],
+      "content": "FR-EA-03 Allow the user to re-enable the ad. Click the link or control labeled \u201cclick here\u201d associated with \u201cTo re-enable it, click here.\u201d After re-enabling, subsequent visits to /entry_ad shall again display the ad on page load."
+    },
+    {
+      "requirement_id": "FR-TY-01",
+      "description": "Randomly include or exclude a typo in the displayed text on page load.",
+      "preconditions": [
+        "User navigates to /typos."
+      ],
+      "user_actions": [
+        "Load /typos.",
+        "Optionally refresh the page multiple times."
+      ],
+      "expected_behavior": [
+        "The page shall display descriptive text explaining that a typo may appear",
+        "randomly.",
+        "On some page loads, at least one word or punctuation shall be incorrect",
+        "(e.g., \u201cwon,t\u201d).",
+        "On other loads, the text may render without such typo."
+      ],
+      "validation_error_handling": [],
+      "content": "FR-TY-01 Randomly include or exclude a typo in the displayed text on page load. Load /typos. Optionally refresh the page multiple times. The page shall display descriptive text explaining that a typo may appear randomly. On some page loads, at least one word or punctuation shall be incorrect (e.g., \u201cwon,t\u201d). On other loads, the text may render without such typo."
+    },
+    {
+      "requirement_id": "FR-ARE-01",
+      "description": "Render a button for dynamically adding elements.",
+      "preconditions": [
+        "User navigates to /add_remove_elements/."
+      ],
+      "user_actions": [
+        "Load /add_remove_elements/."
+      ],
+      "expected_behavior": [
+        "The page shall display heading \u201cAdd/Remove Elements\u201d.",
+        "The page shall display a button labeled \u201cAdd Element\u201d."
+      ],
+      "validation_error_handling": [],
+      "content": "FR-ARE-01 Render a button for dynamically adding elements. Load /add_remove_elements/. The page shall display heading \u201cAdd/Remove Elements\u201d. The page shall display a button labeled \u201cAdd Element\u201d."
+    },
+    {
+      "requirement_id": "FR-ARE-02",
+      "description": "Add a new element to the page when the \u201cAdd Element\u201d button is clicked.",
+      "preconditions": [
+        "/add_remove_elements/ is loaded."
+      ],
+      "user_actions": [
+        "Click \u201cAdd Element\u201d."
+      ],
+      "expected_behavior": [
+        "On each click, the system shall add a new button or UI element",
+        "(commonly \u201cDelete\u201d in this example, although label not shown in snippet;",
+        "exact label is not constrained)."
+      ],
+      "validation_error_handling": [],
+      "content": "FR-ARE-02 Add a new element to the page when the \u201cAdd Element\u201d button is clicked. Click \u201cAdd Element\u201d. On each click, the system shall add a new button or UI element (commonly \u201cDelete\u201d in this example, although label not shown in snippet; exact label is not constrained)."
+    },
+    {
+      "requirement_id": "FR-ARE-03",
+      "description": "Allow removal of dynamically added elements.",
+      "preconditions": [
+        "At least one dynamically added element is present."
+      ],
+      "user_actions": [
+        "Click the control associated with each dynamically added element",
+        "(commonly a Delete button)."
+      ],
+      "expected_behavior": [
+        "The clicked element shall be removed from the DOM and no longer be",
+        "visible."
+      ],
+      "validation_error_handling": [],
+      "content": "FR-ARE-03 Allow removal of dynamically added elements. Click the control associated with each dynamically added element (commonly a Delete button). The clicked element shall be removed from the DOM and no longer be visible."
+    },
+    {
+      "requirement_id": "FR-DE-01",
+      "description": "On each page load, certain page elements may appear or disappear.",
+      "preconditions": [
+        "User navigates to /disappearing_elements."
+      ],
+      "user_actions": [
+        "Load the page multiple times (including refresh)."
+      ],
+      "expected_behavior": [
+        "The page shall display descriptive text explaining elements may",
+        "disappear/reappear on each load.",
+        "On some loads, certain menu items or elements shall be visible; on other",
+        "loads, at least one of them shall not be present."
+      ],
+      "validation_error_handling": [],
+      "content": "FR-DE-01 On each page load, certain page elements may appear or disappear. Load the page multiple times (including refresh). The page shall display descriptive text explaining elements may disappear/reappear on each load. On some loads, certain menu items or elements shall be visible; on other loads, at least one of them shall not be present."
+    },
+    {
+      "requirement_id": "FR-HV-01",
+      "description": "Display multiple user images with hidden details revealed on hover.",
+      "preconditions": [
+        "User navigates to /hovers."
+      ],
+      "user_actions": [
+        "Load /hovers."
+      ],
+      "expected_behavior": [
+        "The page shall display a heading \u201cHovers\u201d.",
+        "The page shall display at least three user images.",
+        "Each user image shall be associated with a set of hidden details:",
+        "name: user1 (or user2, user3)",
+        "A link labeled \u201cView profile\u201d"
+      ],
+      "validation_error_handling": [],
+      "content": "FR-HV-01 Display multiple user images with hidden details revealed on hover. Load /hovers. The page shall display a heading \u201cHovers\u201d. The page shall display at least three user images. Each user image shall be associated with a set of hidden details: name: user1 (or user2, user3) A link labeled \u201cView profile\u201d"
+    },
+    {
+      "requirement_id": "FR-HV-02",
+      "description": "Reveal user details when hovering over each image.",
+      "preconditions": [
+        "/hovers loaded, images visible."
+      ],
+      "user_actions": [
+        "Move the mouse pointer over an image."
+      ],
+      "expected_behavior": [
+        "While hovering over an image, the corresponding user\u2019s name and \u201cView",
+        "profile\u201d link shall be visible.",
+        "When the mouse leaves the image area, the details may be hidden again."
+      ],
+      "validation_error_handling": [],
+      "content": "FR-HV-02 Reveal user details when hovering over each image. Move the mouse pointer over an image. While hovering over an image, the corresponding user\u2019s name and \u201cView profile\u201d link shall be visible. When the mouse leaves the image area, the details may be hidden again."
+    },
+    {
+      "requirement_id": "FR-AB-01",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-AB-01   "
+    },
+    {
+      "requirement_id": "FR-AB-02",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-AB-02   "
+    },
+    {
+      "requirement_id": "FR-DCNT-01",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-DCNT-01   "
+    },
+    {
+      "requirement_id": "FR-DCNT-02",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-DCNT-02   "
+    },
+    {
+      "requirement_id": "FR-SC-01",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-SC-01   "
+    },
+    {
+      "requirement_id": "FR-IN-01",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-IN-01   "
+    },
+    {
+      "requirement_id": "FR-IN-02",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-IN-02   "
+    },
+    {
+      "requirement_id": "FR-HS-01",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-HS-01   "
+    },
+    {
+      "requirement_id": "FR-HS-02",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-HS-02   "
+    },
+    {
+      "requirement_id": "FR-CM-01",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-CM-01   "
+    },
+    {
+      "requirement_id": "FR-CM-02",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-CM-02   "
+    },
+    {
+      "requirement_id": "FR-CD-01",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-CD-01   "
+    },
+    {
+      "requirement_id": "FR-CD-02",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-CD-02   "
+    },
+    {
+      "requirement_id": "FR-EI-01",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-EI-01   "
+    },
+    {
+      "requirement_id": "FR-EI-02",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-EI-02   "
+    },
+    {
+      "requirement_id": "FR-JQM-01",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-JQM-01   "
+    },
+    {
+      "requirement_id": "FR-JQM-02",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-JQM-02   "
+    },
+    {
+      "requirement_id": "FR-JE-01",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-JE-01   "
+    },
+    {
+      "requirement_id": "FR-JE-02",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-JE-02   "
+    },
+    {
+      "requirement_id": "FR-LD-01",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-LD-01   "
+    },
+    {
+      "requirement_id": "FR-LD-02",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-LD-02   "
+    },
+    {
+      "requirement_id": "FR-IS-01",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-IS-01   "
+    },
+    {
+      "requirement_id": "FR-IS-02",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-IS-02   "
+    },
+    {
+      "requirement_id": "FR-DL-01",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-DL-01   "
+    },
+    {
+      "requirement_id": "FR-DL-02",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-DL-02   "
+    },
+    {
+      "requirement_id": "FR-FP-01",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-FP-01   "
+    },
+    {
+      "requirement_id": "FR-FP-02",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-FP-02   "
+    },
+    {
+      "requirement_id": "FR-GL-01",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-GL-01   "
+    },
+    {
+      "requirement_id": "FR-GL-02",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-GL-02   "
+    },
+    {
+      "requirement_id": "FR-FM-01",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-FM-01   "
+    },
+    {
+      "requirement_id": "FR-FM-02",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-FM-02   "
+    },
+    {
+      "requirement_id": "FR-SD-01",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-SD-01   "
+    },
+    {
+      "requirement_id": "FR-SD-02",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-SD-02   "
+    },
+    {
+      "requirement_id": "FR-FR-01",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-FR-01   "
+    },
+    {
+      "requirement_id": "FR-FR-02",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-FR-02   "
+    },
+    {
+      "requirement_id": "FR-FR-03",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-FR-03   "
+    },
+    {
+      "requirement_id": "FR-WIN-01",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-WIN-01   "
+    },
+    {
+      "requirement_id": "FR-WIN-02",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-WIN-02   "
+    },
+    {
+      "requirement_id": "FR-SHC-01",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-SHC-01   "
+    },
+    {
+      "requirement_id": "FR-SHC-02",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-SHC-02   "
+    },
+    {
+      "requirement_id": "FR-U-01",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-U-01   "
+    },
+    {
+      "requirement_id": "FR-U-02",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-U-02   "
+    },
+    {
+      "requirement_id": "FR-U-03",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-U-03   "
+    },
+    {
+      "requirement_id": "FR-U-04",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-U-04   "
+    },
+    {
+      "requirement_id": "FR-U-05",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-U-05   "
+    },
+    {
+      "requirement_id": "FR-P-01",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-P-01   "
+    },
+    {
+      "requirement_id": "FR-P-02",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-P-02   "
+    },
+    {
+      "requirement_id": "FR-P-03",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-P-03   "
+    },
+    {
+      "requirement_id": "FR-R-01",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-R-01   "
+    },
+    {
+      "requirement_id": "FR-R-02",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-R-02   "
+    },
+    {
+      "requirement_id": "FR-R-03",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-R-03   "
+    },
+    {
+      "requirement_id": "FR-C-01",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-C-01   "
+    },
+    {
+      "requirement_id": "FR-C-02",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-C-02   "
+    },
+    {
+      "requirement_id": "FR-C-03",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-C-03   "
+    },
+    {
+      "requirement_id": "FR-M-01",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-M-01   "
+    },
+    {
+      "requirement_id": "FR-M-02",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-M-02   "
+    },
+    {
+      "requirement_id": "FR-UX-01",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-UX-01   "
+    },
+    {
+      "requirement_id": "FR-UX-02",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-UX-02   "
+    },
+    {
+      "requirement_id": "FR-UX-03",
+      "description": "",
+      "preconditions": [],
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": [],
+      "content": "FR-UX-03   "
+    }
+  ]
+}

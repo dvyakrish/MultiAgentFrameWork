@@ -1,0 +1,111 @@
+[
+  {
+    "id": "REQ-001",
+    "requirement": [
+      {
+        "id": "FR-NM-01",
+        "content": "– Notification Message Rendering • Description: Display a notification message above the heading. • Preconditions: User navigates to /notification_message_rendered. • User Actions: • Load /notification_message_rendered. • Expected Behavior: • The page shall display heading “Notification Message”. • The page shall display a notification message above the heading, describing an outcome such as “Action successful” or “Action unsuccessful, please try again” (examples given). • Validation / Error Handling: • The message content may vary; only that a message is shown is required. "
+      },
+      {
+        "id": "FR-NM-02",
+        "content": "– Load New Notification Message • Description: Allow the user to load a new notification message. • Preconditions: /notification_message_rendered is loaded. • User Actions: • Click the link labeled “Click here to load a new message.” • Expected Behavior: • On each click, the system shall display a new notification message (text potentially different from previous message). • Validation / Error Handling: • No explicit error behavior is described if a new message cannot be loaded; the site should not crash or produce visible runtime errors. 3.3.11 Entry Ad (/entry_ad) Source text: “Displays an ad on page load. If closed, it will not appear on subsequent page loads. To re-enable it, click here. Close.” "
+      },
+      {
+        "id": "FR-EA-01",
+        "content": "– Entry Ad Display on First Load • Description: Automatically display an advertisement modal when the page loads. • Preconditions: User navigates to /entry_ad for the first time or when the ad is enabled. • User Actions: • Load /entry_ad. • Expected Behavior: • On page load, the system shall display an advertisement (modal or overlay) on the page. • Validation / Error Handling: • The ad shall be clearly distinguishable from the background content. "
+      },
+      {
+        "id": "FR-EA-02",
+        "content": "– Close Ad and Prevent Reappearance • Description: Allow the user to close the ad and suppress it on subsequent page loads. • Preconditions: Ad is visible on /entry_ad. • User Actions: • Click the “Close” control associated with the ad. • Reload or revisit /entry_ad. • Expected Behavior: • The ad shall be dismissed from view once “Close” is clicked. • On subsequent page loads, the ad shall not appear (as long as the setting remains active). • Validation / Error Handling: • No error messages are required; ad simply does not show again. "
+      },
+      {
+        "id": "FR-EA-03",
+        "content": "– Re-enable Ad • Description: Allow the user to re-enable the ad. • Preconditions: • Ad has been previously closed and is not currently shown. • User Actions: • Click the link or control labeled “click here” associated with “To re-enable it, click here.” • Expected Behavior: • After re-enabling, subsequent visits to /entry_ad shall again display the ad on page load. • Validation / Error Handling: • No explicit error handling is described. 3.3.12 Typos (/typos) Source text: “This example demonstrates "
+      }
+    ],
+    "type": "functional",
+    "testable": true
+  },
+  {
+    "id": "REQ-002",
+    "requirement": [
+      {
+        "id": "UNKNOWN",
+        "content": "User cancels confirm or dismisses prompt without entry; “Result:” output should still render without script errors. • Edge: Multiple rapid clicks on alert buttons; repeated dialogs should not break the page. • Context Menu (/context_menu): • Edge: Right-click outside the specified box should present only default browser context menu, not the custom “the-internet” item. • Negative: If user ignores the alert triggered by context menu selection, the rest of the page should remain functional after alert dismissal. • Hovers (/hovers): • Edge: Hover events on mobile/touch environments may not behave as in desktop; user may need to tap; no explicit adaptation is described, so primary test focus is desktop browsers. • Horizontal Slider (/horizontal_slider): • Edge: Keyboard and mouse interactions should both be supported; repeated movement beyond extremes should clamp value at minimum or maximum. 5.4 Layout and Rendering Scenarios • Large & Deep DOM (/large): • Edge: Slow rendering or heavy scroll due to large DOM; tests should ensure page remains responsive and no critical JS errors occur. • Infinite Scroll (/infinite_scroll): • Negative: Scrolling beyond available dynamically loaded content should gracefully stop adding new sections without error. • Floating Menu (/floating_menu): • Edge: Very fast scrolling should not detach the floating menu from its expected position or cause flickering. • Shifting Content (/shifting_content): • Edge: Pixel-level shifts on each load can cause automation based on absolute positions to fail; locators should be robust to such shifts. 5.5 Browser and System Edge Cases • Geolocation (/geolocation): • Negative: User denies location permission; the page should handle this gracefully (e.g., no coordinates available) without crashing. • Edge: Location services temporarily unavailable; a message or empty coordinates should appear rather than unhandled errors. • Windows (/windows): • Edge: Pop-up blockers enabled; new window may not open; base page should still function without errors. • JavaScript Error (/javascript_error): • Edge: JS error on load is intentional; tests should verify that error exists while page remains at least partially accessible for inspection. 6. Out-of-Scope Items This SRS explicitly excludes the following: 1. Backend Data Storage and Business Logic • No requirements are specified for databases, persistence, or server-side business rules beyond what is observable in the UI. • User accounts, password retrieval logic, or content management processes behind the examples are out of scope. 2. Security Policies Beyond Examples • System-wide authentication, authorization, and security policies (e.g., OWASP controls, encryption) are not defined beyond the “Form Authentication” example context. • Secure file downloads’ server configuration and access control are not specified. 3. Mobile-Specific Behavior • Responsive design, mobile breakpoints, and touch-specific optimizations are not covered. All requirements assume desktop-class browsers. 4. Exact Visual Design Specifications • Pixel-perfect positioning, colors, fonts, font sizes, and spacing beyond high-level usability and consistency expectations are not defined. • Branding, logos, and graphic design guidelines are out of scope. 5. Accessibility Compliance • Detailed accessibility requirements (ARIA roles, screen reader support, keyboard-only navigation beyond the demonstrated examples) are not defined. 6. Internationalization and Localization • The site content"
+      }
+    ],
+    "type": "functional",
+    "testable": true
+  },
+  {
+    "id": "REQ-003",
+    "requirement": [
+      {
+        "id": "FR-HV-02",
+        "content": "– Hover-to-Reveal Behavior • Description: Reveal user details when hovering over each image. • Preconditions: /hovers loaded, images visible. • User Actions: • Move the mouse pointer over an image. • Expected Behavior: • While hovering over an image, the corresponding user’s name and “View profile” link shall be visible. • When the mouse leaves the image area, the details may be hidden again. • Validation / Error Handling: • No error messages; purely UI behavior. 3.4 Other Example Modules (Concise Functional Requirements) For completeness, the following modules are described with concise but testable requirements, based on their descriptive text. 3.4.1 A/B Test (/abtest) • "
+      },
+      {
+        "id": "FR-AB-01",
+        "content": ": The page shall describe A/B testing or split testing as a way to test different versions of pages to determine which works best. • "
+      },
+      {
+        "id": "FR-AB-02",
+        "content": ": The page content may vary to reflect different versions; the heading “No A/B Test” is present in the inspected variant. 3.4.2 Dynamic Content (/dynamic_content) • "
+      },
+      {
+        "id": "FR-DCNT-01",
+        "content": ": The page shall load new text and images on each page refresh, demonstrating changing content. • "
+      },
+      {
+        "id": "FR-DCNT-02",
+        "content": ": When ?with_content=static is appended to the URL or the “click here” link is used, some of the content shall become static. 3.4.3 Status Codes (/status_codes) • "
+      },
+      {
+        "id": "FR-SC-01",
+        "content": ": The page shall explain HTTP status codes and list standard codes (Success, Redirection, Client Error, Server Error) with a link to a complete list. 3.4.4 Inputs (/inputs) • "
+      },
+      {
+        "id": "FR-IN-01",
+        "content": ": The page shall render a numeric input field labeled “Number”. • "
+      },
+      {
+        "id": "FR-IN-02",
+        "content": ": The field shall accept numeric entry according to browser default behavior (e.g., up/down arrows). 3.4.5 Horizontal Slider (/horizontal_slider) • "
+      },
+      {
+        "id": "FR-HS-01",
+        "content": ": The page shall show a horizontal slider control and an associated value indicator to its right. • "
+      },
+      {
+        "id": "FR-HS-02",
+        "content": ": When the slider is focused and moved (keyboard arrows or mouse drag), the value displayed to the right shall update accordingly. 3.4.6 Context Menu (/context_menu) • "
+      },
+      {
+        "id": "FR-CM-01",
+        "content": ": The page shall display a box area where right-click triggers a custom context menu item called “the-internet”. • "
+      },
+      {
+        "id": "FR-CM-02",
+        "content": ": Selecting the custom context menu item shall trigger a JavaScript alert. 3.4.7 Challenging DOM (/challenging_dom) • "
+      },
+      {
+        "id": "FR-CD-01",
+        "content": ": The page shall display a table with headers “Lorem, Ipsum, Dolor, Sit, Amet, Diceret, Action” and multiple rows with numbered values (Iuvaret0, Iuvaret1, etc.) and “edit delete” actions. • "
+      },
+      {
+        "id": "FR-CD-02",
+        "content": ": The page shall describe that locators are intentionally difficult (unique IDs, no helpful locators, canvas element). 3.4.8 Exit Intent (/exit_intent) • "
+      },
+      {
+        "id": "FR-EI-01",
+        "content": ": When the mouse moves out of the viewport pane, the system shall display a modal window encouraging user action (e.g., sign up). • "
+      },
+      {
+        "id": "FR-EI-02",
+        "content": ": The modal shall include a “Close” control "
+      }
+    ],
+    "type": "functional",
+    "testable": true
+  }
+]

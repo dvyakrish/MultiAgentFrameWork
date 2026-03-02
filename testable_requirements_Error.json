@@ -1,0 +1,134 @@
+{
+  "query": "error",
+  "count": 5,
+  "requirements": [
+    {
+      "id": "FR-EA-03",
+      "requirement": [
+        {
+          "id": "FR-EA-03-TC001",
+          "actions": [
+            {
+              "step": "Click the link or control labeled “click here” associated with “To re"
+            },
+            {
+              "step": "enable"
+            },
+            {
+              "step": "it, click here.”"
+            }
+          ],
+          "assertions": [
+            {
+              "check": "After re"
+            },
+            {
+              "check": "enabling, subsequent visits to /entry_ad shall again display the ad"
+            },
+            {
+              "check": "on page load."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FR-FA-03",
+      "requirement": [
+        {
+          "id": "FR-FA-03-TC001",
+          "actions": [
+            {
+              "step": "Enter any username and/or password combination other than the known"
+            },
+            {
+              "step": "valid tomsmith / SuperSecretPassword!."
+            },
+            {
+              "step": "Click the “Login” button."
+            }
+          ],
+          "assertions": [
+            {
+              "check": "The system shall display an error message indicating that the information"
+            },
+            {
+              "check": "is wrong."
+            },
+            {
+              "check": "The system shall not navigate to the secure area page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FR-JE-01",
+      "requirement": [
+        {
+          "id": "FR-JE-01-TC001",
+          "actions": [],
+          "assertions": [
+            {
+              "check": "Verify expected behavior"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FR-TY-01",
+      "requirement": [
+        {
+          "id": "FR-TY-01-TC001",
+          "actions": [
+            {
+              "step": "Load /typos."
+            },
+            {
+              "step": "Optionally refresh the page multiple times."
+            }
+          ],
+          "assertions": [
+            {
+              "check": "The page shall display descriptive text explaining that a typo may appear"
+            },
+            {
+              "check": "randomly."
+            },
+            {
+              "check": "On some page loads, at least one word or punctuation shall be incorrect"
+            },
+            {
+              "check": "(e.g., “won,t”)."
+            },
+            {
+              "check": "On other loads, the text may render without such typo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FR-NM-02",
+      "requirement": [
+        {
+          "id": "FR-NM-02-TC001",
+          "actions": [
+            {
+              "step": "Click the link labeled “Click here to load a new message.”"
+            }
+          ],
+          "assertions": [
+            {
+              "check": "On each click, the system shall display a new notification message (text"
+            },
+            {
+              "check": "potentially different from previous message)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

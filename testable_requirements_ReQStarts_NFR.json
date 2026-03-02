@@ -1,0 +1,76 @@
+{
+  "query": "Give me all requirements with IDs starting NFR",
+  "count": 5,
+  "requirements": [
+    {
+      "id": "NFR-U-05",
+      "requirement": [
+        {
+          "id": "NFR-U-05-TC001",
+          "actions": [],
+          "assertions": [
+            {
+              "check": "Verify expected behavior"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NFR-M-02",
+      "requirement": [
+        {
+          "id": "NFR-M-02-TC001",
+          "actions": [],
+          "assertions": [
+            {
+              "check": "Verify expected behavior"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NFR-UX-01",
+      "requirement": [
+        {
+          "id": "NFR-UX-01-TC001",
+          "actions": [],
+          "assertions": [
+            {
+              "check": "Verify expected behavior"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NFR-U-04",
+      "requirement": [
+        {
+          "id": "NFR-U-04-TC001",
+          "actions": [],
+          "assertions": [
+            {
+              "check": "Verify expected behavior"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NFR-P-01",
+      "requirement": [
+        {
+          "id": "NFR-P-01-TC001",
+          "actions": [],
+          "assertions": [
+            {
+              "check": "Verify expected behavior"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

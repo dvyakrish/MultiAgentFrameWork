@@ -1,0 +1,48 @@
+{
+  "status": "success",
+  "query": "login",
+  "results": [
+    {
+      "id": "FR-FA-01",
+      "description": "Display username and password fields with a Login button. •",
+      "preconditions": "",
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": []
+    },
+    {
+      "id": "FR-FA-03",
+      "description": "Display error messages when login information is incorrect. •",
+      "preconditions": "",
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": []
+    }
+  ],
+  "similar_results": [
+    {
+      "id": "FR-G-02",
+      "description": "Provide a consistent footer section attributing the site to Elemental Selenium on most example pages. •",
+      "preconditions": "",
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": []
+    },
+    {
+      "id": "FR-DL-01",
+      "description": "Present two separate examples of dynamically loaded page elements. •",
+      "preconditions": "",
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": []
+    },
+    {
+      "id": "UNKNOWN",
+      "description": "",
+      "preconditions": "",
+      "user_actions": [],
+      "expected_behavior": [],
+      "validation_error_handling": []
+    }
+  ]
+}

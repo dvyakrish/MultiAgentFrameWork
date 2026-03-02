@@ -1,0 +1,86 @@
+{
+  "query": "UI standards",
+  "count": 5,
+  "requirements": [
+    {
+      "id": "NFR-U-05",
+      "requirement": [
+        {
+          "id": "NFR-U-05-TC001",
+          "actions": [],
+          "assertions": [
+            {
+              "check": "Verify expected behavior"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NFR-U-04",
+      "requirement": [
+        {
+          "id": "NFR-U-04-TC001",
+          "actions": [],
+          "assertions": [
+            {
+              "check": "Verify expected behavior"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NFR-U-03",
+      "requirement": [
+        {
+          "id": "NFR-U-03-TC001",
+          "actions": [],
+          "assertions": [
+            {
+              "check": "Verify expected behavior"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NFR-UX-01",
+      "requirement": [
+        {
+          "id": "NFR-UX-01-TC001",
+          "actions": [],
+          "assertions": [
+            {
+              "check": "Verify expected behavior"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FR-HV-02",
+      "requirement": [
+        {
+          "id": "FR-HV-02-TC001",
+          "actions": [
+            {
+              "step": "Move the mouse pointer over an image."
+            }
+          ],
+          "assertions": [
+            {
+              "check": "While hovering over an image, the corresponding user’s name and “View"
+            },
+            {
+              "check": "profile” link shall be visible."
+            },
+            {
+              "check": "When the mouse leaves the image area, the details may be hidden again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

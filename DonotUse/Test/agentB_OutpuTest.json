@@ -1,0 +1,20 @@
+[
+    {
+        "id": "REQ-001",
+        "requirement": "",
+        "playwright_script": "import { test } from '@playwright/test';\n\n// TODO: Implement Playwright test for REQ-001: \ntest('', async ({ page }) => {\n    // Steps to be implemented\n});",
+        "ts_file": "agentB_test\\REQ-001.spec.ts"
+    },
+    {
+        "id": "REQ-002",
+        "requirement": "",
+        "playwright_script": "import { test } from '@playwright/test';\n\n// TODO: Implement Playwright test for REQ-002: \ntest('', async ({ page }) => {\n    // Steps to be implemented\n});",
+        "ts_file": "agentB_test\\REQ-002.spec.ts"
+    },
+    {
+        "id": "REQ-003",
+        "requirement": "",
+        "playwright_script": "import { test } from '@playwright/test';\n\n// TODO: Implement Playwright test for REQ-003: \ntest('', async ({ page }) => {\n    // Steps to be implemented\n});",
+        "ts_file": "agentB_test\\REQ-003.spec.ts"
+    }
+]

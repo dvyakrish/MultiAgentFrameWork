@@ -1,0 +1,137 @@
+{
+  "query": "attachment",
+  "count": 5,
+  "requirements": [
+    {
+      "id": "FR-UP-01",
+      "requirement": [
+        {
+          "id": "FR-UP-01-TC001",
+          "actions": [
+            {
+              "step": "Load /upload."
+            }
+          ],
+          "assertions": [
+            {
+              "check": "The page shall display heading “File Uploader”."
+            },
+            {
+              "check": "The page shall display a file input control allowing the user to choose a"
+            },
+            {
+              "check": "file from their system."
+            },
+            {
+              "check": "The page shall display an “Upload” button to initiate upload."
+            },
+            {
+              "check": "The page may present a drag"
+            },
+            {
+              "check": "and"
+            },
+            {
+              "check": "drop area for file selection per the"
+            },
+            {
+              "check": "descriptive text."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FR-DL-01",
+      "requirement": [
+        {
+          "id": "FR-DL-01-TC001",
+          "actions": [
+            {
+              "step": "Load /dynamic_loading."
+            }
+          ],
+          "assertions": [
+            {
+              "check": "The page shall display heading “Dynamically Loaded Page Elements”."
+            },
+            {
+              "check": "The page shall provide two example links or sections:"
+            },
+            {
+              "check": "Example 1: Element on page that is hidden."
+            },
+            {
+              "check": "Example 2: Element rendered after the fact."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FR-UP-02",
+      "requirement": [
+        {
+          "id": "FR-UP-02-TC001",
+          "actions": [
+            {
+              "step": "Click the “Upload” button."
+            }
+          ],
+          "assertions": [
+            {
+              "check": "The system shall accept the selected file and navigate to or update the"
+            },
+            {
+              "check": "page to reflect that the file has been uploaded (confirmation text behavior"
+            },
+            {
+              "check": "is inferred from typical uploader patterns but not explicitly described in"
+            },
+            {
+              "check": "the snippet; only that user is instructed to click upload)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FR-HV-02",
+      "requirement": [
+        {
+          "id": "FR-HV-02-TC001",
+          "actions": [
+            {
+              "step": "Move the mouse pointer over an image."
+            }
+          ],
+          "assertions": [
+            {
+              "check": "While hovering over an image, the corresponding user’s name and “View"
+            },
+            {
+              "check": "profile” link shall be visible."
+            },
+            {
+              "check": "When the mouse leaves the image area, the details may be hidden again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FR-CD-02",
+      "requirement": [
+        {
+          "id": "FR-CD-02-TC001",
+          "actions": [],
+          "assertions": [
+            {
+              "check": "Verify expected behavior"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

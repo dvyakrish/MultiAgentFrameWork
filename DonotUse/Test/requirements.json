@@ -1,0 +1,314 @@
+{
+  "status": "success",
+  "query": "Error Handling",
+  "results": [
+    {
+      "id": "FR-G-01",
+      "description": "Display a list of links to all available example pages. • Preconditions: User accesses https://the-internet.herokuapp.com/. • User Actions: • Load the root URL. • Expected System Behavior: • The page shall display a heading “Welcome to the-internet” and a subheading “Available Examples”. • The page shall present a vertical list of example names, each rendered as a hyperlink. • Each hyperlink text shall match the example name (e.g., “Checkboxes”, “File Upload”, “Typos”). • Validation / Error Handling: • There is no explicit validation; the page must render successfully without requiring input.",
+      "preconditions": "User accesses https://the-internet.herokuapp.com/. • User Actions: • Load the root URL. • Expected System Behavior: • The page shall display a heading “Welcome to the-internet” and a subheading “Available Examples”. • The page shall present a vertical list of example names, each rendered as a hyperlink. • Each hyperlink text shall match the example name (e.g., “Checkboxes”, “File Upload”, “Typos”). • Validation / Error Handling: • There is no explicit validation; the page must render successfully without requiring input.",
+      "user_actions": [
+        "• Load the root URL. • Expected System Behavior: • The page shall display a heading “Welcome to the-internet” and a subheading “Available Examples”. • The page shall present a vertical list of example names, each rendered as a hyperlink. • Each hyperlink text shall match the example name (e.g., “Checkboxes”, “File Upload”, “Typos”). • Validation / Error Handling: • There is no explicit validation; the page must render successfully without requiring input."
+      ],
+      "expected_behavior": [],
+      "validation_error_handling": []
+    },
+    {
+      "id": "FR-G-02",
+      "description": "Provide a consistent footer section attributing the site to Elemental Selenium on most example pages. • Preconditions: User navigates to an example page (e.g., /checkboxes, /upload, /dropdown, /inputs, /download). • User Actions: • Scroll to the bottom of the example page. • Expected System Behavior: • The page shall display a footer containing the text “Powered by Elemental Selenium”. • Validation / Error Handling: • No user input; footer rendering must not interfere with the primary feature. 3.3 Selected Feature Modules Below, detailed requirements are specified for representative and higher-interaction modules. Remaining modules are covered in section 3.4 at a concise but still precise level. 3.3.1 Checkboxes (/checkboxes) Source text: “Checkboxes checkbox 1 checkbox 2 Powered by Elemental Selenium”.",
+      "preconditions": "User navigates to an example page (e.g., /checkboxes, /upload, /dropdown, /inputs, /download). • User Actions: • Scroll to the bottom of the example page. • Expected System Behavior: • The page shall display a footer containing the text “Powered by Elemental Selenium”. • Validation / Error Handling: • No user input; footer rendering must not interfere with the primary feature. 3.3 Selected Feature Modules Below, detailed requirements are specified for representative and higher-interaction modules. Remaining modules are covered in section 3.4 at a concise but still precise level. 3.3.1 Checkboxes (/checkboxes) Source text: “Checkboxes checkbox 1 checkbox 2 Powered by Elemental Selenium”.",
+      "user_actions": [
+        "• Scroll to the bottom of the example page. • Expected System Behavior: • The page shall display a footer containing the text “Powered by Elemental Selenium”. • Validation / Error Handling: • No user input; footer rendering must not interfere with the primary feature. 3.3 Selected Feature Modules Below, detailed requirements are specified for representative and higher-interaction modules. Remaining modules are covered in section 3.4 at a concise but still precise level. 3.3.1 Checkboxes (/checkboxes) Source text: “Checkboxes checkbox 1 checkbox 2 Powered by Elemental Selenium”."
+      ],
+      "expected_behavior": [],
+      "validation_error_handling": []
+    },
+    {
+      "id": "FR-CB-01",
+      "description": "Display two checkboxes with labels. • Preconditions: User navigates to /checkboxes. • User Actions: • Load /checkboxes. • Expected Behavior: • The page shall display at least two checkbox input controls, labeled “checkbox 1” and “checkbox 2” or equivalent nearby text. • Validation / Error Handling: • The page shall load without requiring user input.",
+      "preconditions": "User navigates to /checkboxes. • User Actions: • Load /checkboxes. • Expected Behavior: • The page shall display at least two checkbox input controls, labeled “checkbox 1” and “checkbox 2” or equivalent nearby text. • Validation / Error Handling: • The page shall load without requiring user input.",
+      "user_actions": [
+        "• Load /checkboxes. • Expected Behavior: • The page shall display at least two checkbox input controls, labeled “checkbox 1” and “checkbox 2” or equivalent nearby text. • Validation / Error Handling: • The page shall load without requiring user input."
+      ],
+      "expected_behavior": [
+        "• The page shall display at least two checkbox input controls, labeled “checkbox 1” and “checkbox 2” or equivalent nearby text. • Validation / Error Handling: • The page shall load without requiring user input."
+      ],
+      "validation_error_handling": []
+    },
+    {
+      "id": "FR-CB-02",
+      "description": "Allow the user to toggle checkbox states. • Preconditions: /checkboxes is loaded and at least one checkbox is visible. • User Actions: • Click a checkbox. • Expected Behavior: • On click, the target checkbox shall toggle its checked/unchecked state according to browser default behavior. • Validation / Error Handling: • No explicit error messages. Browser default behavior applies. 3.3.2 Form Authentication / Login (/login) Source text: “This is where you can log into the secure area. Enter tomsmith for the username and SuperSecretPassword! for the password. If the information is wrong you should see error messages. Username, Password, Login.”",
+      "preconditions": "/checkboxes is loaded and at least one checkbox is visible. • User Actions: • Click a checkbox. • Expected Behavior: • On click, the target checkbox shall toggle its checked/unchecked state according to browser default behavior. • Validation / Error Handling: • No explicit error messages. Browser default behavior applies. 3.3.2 Form Authentication / Login (/login) Source text: “This is where you can log into the secure area. Enter tomsmith for the username and SuperSecretPassword! for the password. If the information is wrong you should see error messages. Username, Password, Login.”",
+      "user_actions": [
+        "• Click a checkbox. • Expected Behavior: • On click, the target checkbox shall toggle its checked/unchecked state according to browser default behavior. • Validation / Error Handling: • No explicit error messages. Browser default behavior applies. 3.3.2 Form Authentication / Login (/login) Source text: “This is where you can log into the secure area. Enter tomsmith for the username and SuperSecretPassword! for the password. If the information is wrong you should see error messages. Username, Password, Login.”"
+      ],
+      "expected_behavior": [
+        "• On click, the target checkbox shall toggle its checked/unchecked state according to browser default behavior. • Validation / Error Handling: • No explicit error messages. Browser default behavior applies. 3.3.2 Form Authentication / Login (/login) Source text: “This is where you can log into the secure area. Enter tomsmith for the username and SuperSecretPassword! for the password. If the information is wrong you should see error messages. Username, Password, Login.”"
+      ],
+      "validation_error_handling": []
+    },
+    {
+      "id": "FR-FA-02",
+      "description": "Grant access to a secure area when valid credentials are provided. • Preconditions: • /login is loaded. • User Actions: • Enter “tomsmith” in the Username field. • Enter “SuperSecretPassword!” in the Password field. • Click the “Login” button. • Expected Behavior: • The system shall authenticate the user as successful when the username is “tomsmith” and password is “SuperSecretPassword!”. • Upon success, the system shall navigate to a “secure area” page (e.g., via URL change /secure or equivalent) that indicates successful login. (The exact text on that page is inferred only as “secure area” from the source and is not otherwise constrained.) • Validation / Error Handling: • No error message shall be displayed for the above valid credentials.",
+      "preconditions": "• /login is loaded. • User Actions: • Enter “tomsmith” in the Username field. • Enter “SuperSecretPassword!” in the Password field. • Click the “Login” button. • Expected Behavior: • The system shall authenticate the user as successful when the username is “tomsmith” and password is “SuperSecretPassword!”. • Upon success, the system shall navigate to a “secure area” page (e.g., via URL change /secure or equivalent) that indicates successful login. (The exact text on that page is inferred only as “secure area” from the source and is not otherwise constrained.) • Validation / Error Handling: • No error message shall be displayed for the above valid credentials.",
+      "user_actions": [
+        "• Enter “tomsmith” in the Username field. • Enter “SuperSecretPassword!” in the Password field. • Click the “Login” button. • Expected Behavior: • The system shall authenticate the user as successful when the username is “tomsmith” and password is “SuperSecretPassword!”. • Upon success, the system shall navigate to a “secure area” page (e.g., via URL change /secure or equivalent) that indicates successful login. (The exact text on that page is inferred only as “secure area” from the source and is not otherwise constrained.) • Validation / Error Handling: • No error message shall be displayed for the above valid credentials."
+      ],
+      "expected_behavior": [
+        "• The system shall authenticate the user as successful when the username is “tomsmith” and password is “SuperSecretPassword!”. • Upon success, the system shall navigate to a “secure area” page (e.g., via URL change /secure or equivalent) that indicates successful login. (The exact text on that page is inferred only as “secure area” from the source and is not otherwise constrained.) • Validation / Error Handling: • No error message shall be displayed for the above valid credentials."
+      ],
+      "validation_error_handling": []
+    },
+    {
+      "id": "FR-FA-03",
+      "description": "Display error messages when login information is incorrect. • Preconditions: /login is loaded. • User Actions: • Enter any username and/or password combination other than the known valid tomsmith / SuperSecretPassword!. • Click the “Login” button. • Expected Behavior: • The system shall display an error message indicating that the information is wrong. • The system shall not navigate to the secure area page. • Validation / Error Handling: • The error message shall be visually associated with the login form (exact text is not constrained beyond indicating wrong information). 3.3.3 Dropdown List (/dropdown) Source text: “Dropdown List – Please select an option – Option 1 – Option 2.”",
+      "preconditions": "/login is loaded. • User Actions: • Enter any username and/or password combination other than the known valid tomsmith / SuperSecretPassword!. • Click the “Login” button. • Expected Behavior: • The system shall display an error message indicating that the information is wrong. • The system shall not navigate to the secure area page. • Validation / Error Handling: • The error message shall be visually associated with the login form (exact text is not constrained beyond indicating wrong information). 3.3.3 Dropdown List (/dropdown) Source text: “Dropdown List – Please select an option – Option 1 – Option 2.”",
+      "user_actions": [
+        "• Enter any username and/or password combination other than the known valid tomsmith / SuperSecretPassword!. • Click the “Login” button. • Expected Behavior: • The system shall display an error message indicating that the information is wrong. • The system shall not navigate to the secure area page. • Validation / Error Handling: • The error message shall be visually associated with the login form (exact text is not constrained beyond indicating wrong information). 3.3.3 Dropdown List (/dropdown) Source text: “Dropdown List – Please select an option – Option 1 – Option 2.”"
+      ],
+      "expected_behavior": [
+        "• The system shall display an error message indicating that the information is wrong. • The system shall not navigate to the secure area page. • Validation / Error Handling: • The error message shall be visually associated with the login form (exact text is not constrained beyond indicating wrong information). 3.3.3 Dropdown List (/dropdown) Source text: “Dropdown List – Please select an option – Option 1 – Option 2.”"
+      ],
+      "validation_error_handling": []
+    },
+    {
+      "id": "FR-DD-01",
+      "description": "Display a selectable dropdown list with two options. • Preconditions: User navigates to /dropdown. • User Actions: • Load /dropdown. • Expected Behavior: • The page shall display a descriptive heading “Dropdown List”. • The page shall present a dropdown (select element) with a default prompt “Please select an option” or equivalent text. • The dropdown shall include at least “Option 1” and “Option 2” as selectable options. • Validation / Error Handling: • No validation is applied until user selection; no error states are described.",
+      "preconditions": "User navigates to /dropdown. • User Actions: • Load /dropdown. • Expected Behavior: • The page shall display a descriptive heading “Dropdown List”. • The page shall present a dropdown (select element) with a default prompt “Please select an option” or equivalent text. • The dropdown shall include at least “Option 1” and “Option 2” as selectable options. • Validation / Error Handling: • No validation is applied until user selection; no error states are described.",
+      "user_actions": [
+        "• Load /dropdown. • Expected Behavior: • The page shall display a descriptive heading “Dropdown List”. • The page shall present a dropdown (select element) with a default prompt “Please select an option” or equivalent text. • The dropdown shall include at least “Option 1” and “Option 2” as selectable options. • Validation / Error Handling: • No validation is applied until user selection; no error states are described."
+      ],
+      "expected_behavior": [
+        "• The page shall display a descriptive heading “Dropdown List”. • The page shall present a dropdown (select element) with a default prompt “Please select an option” or equivalent text. • The dropdown shall include at least “Option 1” and “Option 2” as selectable options. • Validation / Error Handling: • No validation is applied until user selection; no error states are described."
+      ],
+      "validation_error_handling": []
+    },
+    {
+      "id": "FR-DD-02",
+      "description": "Allow the user to change the dropdown selection. • Preconditions: /dropdown is loaded, dropdown visible. • User Actions: • Click the dropdown and select an option (Option 1 or Option 2). • Expected Behavior: • The dropdown’s visible selection shall update to show the chosen option. • Validation / Error Handling: • No error message or further navigation is required; selection is accepted silently. 3.3.4 Dynamic Controls (/dynamic_controls) Source text: “This example demonstrates when elements (e.g., checkbox, input field, etc.) are changed asynchronously.”",
+      "preconditions": "/dropdown is loaded, dropdown visible. • User Actions: • Click the dropdown and select an option (Option 1 or Option 2). • Expected Behavior: • The dropdown’s visible selection shall update to show the chosen option. • Validation / Error Handling: • No error message or further navigation is required; selection is accepted silently. 3.3.4 Dynamic Controls (/dynamic_controls) Source text: “This example demonstrates when elements (e.g., checkbox, input field, etc.) are changed asynchronously.”",
+      "user_actions": [
+        "• Click the dropdown and select an option (Option 1 or Option 2). • Expected Behavior: • The dropdown’s visible selection shall update to show the chosen option. • Validation / Error Handling: • No error message or further navigation is required; selection is accepted silently. 3.3.4 Dynamic Controls (/dynamic_controls) Source text: “This example demonstrates when elements (e.g., checkbox, input field, etc.) are changed asynchronously.”"
+      ],
+      "expected_behavior": [
+        "• The dropdown’s visible selection shall update to show the chosen option. • Validation / Error Handling: • No error message or further navigation is required; selection is accepted silently. 3.3.4 Dynamic Controls (/dynamic_controls) Source text: “This example demonstrates when elements (e.g., checkbox, input field, etc.) are changed asynchronously.”"
+      ],
+      "validation_error_handling": []
+    },
+    {
+      "id": "FR-DL-01",
+      "description": "Present two separate examples of dynamically loaded page elements. • Preconditions: User navigates to /dynamic_loading. • User Actions: • Load /dynamic_loading. • Expected Behavior: • The page shall display heading “Dynamically Loaded Page Elements”. • The page shall provide two example links or sections: • Example 1: Element on page that is hidden. • Example 2: Element rendered after the fact. • Validation / Error Handling: • No validation on overview page; interactions occur within examples (not fully visible in provided HTML). 3.3.6 File Upload (/upload) Source text: “File Uploader – Choose a file on your system and then click upload. Or, drag and drop a file into the area below.”",
+      "preconditions": "User navigates to /dynamic_loading. • User Actions: • Load /dynamic_loading. • Expected Behavior: • The page shall display heading “Dynamically Loaded Page Elements”. • The page shall provide two example links or sections: • Example 1: Element on page that is hidden. • Example 2: Element rendered after the fact. • Validation / Error Handling: • No validation on overview page; interactions occur within examples (not fully visible in provided HTML). 3.3.6 File Upload (/upload) Source text: “File Uploader – Choose a file on your system and then click upload. Or, drag and drop a file into the area below.”",
+      "user_actions": [
+        "• Load /dynamic_loading. • Expected Behavior: • The page shall display heading “Dynamically Loaded Page Elements”. • The page shall provide two example links or sections: • Example 1: Element on page that is hidden. • Example 2: Element rendered after the fact. • Validation / Error Handling: • No validation on overview page; interactions occur within examples (not fully visible in provided HTML). 3.3.6 File Upload (/upload) Source text: “File Uploader – Choose a file on your system and then click upload. Or, drag and drop a file into the area below.”"
+      ],
+      "expected_behavior": [
+        "• The page shall display heading “Dynamically Loaded Page Elements”. • The page shall provide two example links or sections: • Example 1: Element on page that is hidden. • Example 2: Element rendered after the fact. • Validation / Error Handling: • No validation on overview page; interactions occur within examples (not fully visible in provided HTML). 3.3.6 File Upload (/upload) Source text: “File Uploader – Choose a file on your system and then click upload. Or, drag and drop a file into the area below.”"
+      ],
+      "validation_error_handling": []
+    },
+    {
+      "id": "FR-UP-01",
+      "description": "Provide a file selection and upload capability. • Preconditions: User navigates to /upload. • User Actions: • Load /upload. • Expected Behavior: • The page shall display heading “File Uploader”. • The page shall display a file input control allowing the user to choose a file from their system. • The page shall display an “Upload” button to initiate upload. • The page may present a drag-and-drop area for file selection per the descriptive text. • Validation / Error Handling: • If the user attempts to submit without selecting a file, browser default file input behavior applies (no additional constraints observable).",
+      "preconditions": "User navigates to /upload. • User Actions: • Load /upload. • Expected Behavior: • The page shall display heading “File Uploader”. • The page shall display a file input control allowing the user to choose a file from their system. • The page shall display an “Upload” button to initiate upload. • The page may present a drag-and-drop area for file selection per the descriptive text. • Validation / Error Handling: • If the user attempts to submit without selecting a file, browser default file input behavior applies (no additional constraints observable).",
+      "user_actions": [
+        "• Load /upload. • Expected Behavior: • The page shall display heading “File Uploader”. • The page shall display a file input control allowing the user to choose a file from their system. • The page shall display an “Upload” button to initiate upload. • The page may present a drag-and-drop area for file selection per the descriptive text. • Validation / Error Handling: • If the user attempts to submit without selecting a file, browser default file input behavior applies (no additional constraints observable)."
+      ],
+      "expected_behavior": [
+        "• The page shall display heading “File Uploader”. • The page shall display a file input control allowing the user to choose a file from their system. • The page shall display an “Upload” button to initiate upload. • The page may present a drag-and-drop area for file selection per the descriptive text. • Validation / Error Handling: • If the user attempts to submit without selecting a file, browser default file input behavior applies (no additional constraints observable)."
+      ],
+      "validation_error_handling": []
+    },
+    {
+      "id": "FR-UP-02",
+      "description": "Allow the user to upload a file and display confirmation. • Preconditions: • /upload is loaded. • The user has selected a file using the file input or drag-and-drop. • User Actions: • Click the “Upload” button. • Expected Behavior: • The system shall accept the selected file and navigate to or update the page to reflect that the file has been uploaded (confirmation text behavior is inferred from typical uploader patterns but not explicitly described in the snippet; only that user is instructed to click upload). • Validation / Error Handling: • No explicit error text is provided in the HTML; any file-related errors are outside observable scope. 3.3.7 JavaScript Alerts (/javascript_alerts) Source text: “JavaScript Alerts – Here are some examples of different JavaScript alerts… Click for JS Alert / Click for JS Confirm / Click for JS Prompt. Result:”.",
+      "preconditions": "• /upload is loaded. • The user has selected a file using the file input or drag-and-drop. • User Actions: • Click the “Upload” button. • Expected Behavior: • The system shall accept the selected file and navigate to or update the page to reflect that the file has been uploaded (confirmation text behavior is inferred from typical uploader patterns but not explicitly described in the snippet; only that user is instructed to click upload). • Validation / Error Handling: • No explicit error text is provided in the HTML; any file-related errors are outside observable scope. 3.3.7 JavaScript Alerts (/javascript_alerts) Source text: “JavaScript Alerts – Here are some examples of different JavaScript alerts… Click for JS Alert / Click for JS Confirm / Click for JS Prompt. Result:”.",
+      "user_actions": [
+        "• Click the “Upload” button. • Expected Behavior: • The system shall accept the selected file and navigate to or update the page to reflect that the file has been uploaded (confirmation text behavior is inferred from typical uploader patterns but not explicitly described in the snippet; only that user is instructed to click upload). • Validation / Error Handling: • No explicit error text is provided in the HTML; any file-related errors are outside observable scope. 3.3.7 JavaScript Alerts (/javascript_alerts) Source text: “JavaScript Alerts – Here are some examples of different JavaScript alerts… Click for JS Alert / Click for JS Confirm / Click for JS Prompt. Result:”."
+      ],
+      "expected_behavior": [
+        "• The system shall accept the selected file and navigate to or update the page to reflect that the file has been uploaded (confirmation text behavior is inferred from typical uploader patterns but not explicitly described in the snippet; only that user is instructed to click upload). • Validation / Error Handling: • No explicit error text is provided in the HTML; any file-related errors are outside observable scope. 3.3.7 JavaScript Alerts (/javascript_alerts) Source text: “JavaScript Alerts – Here are some examples of different JavaScript alerts… Click for JS Alert / Click for JS Confirm / Click for JS Prompt. Result:”."
+      ],
+      "validation_error_handling": []
+    },
+    {
+      "id": "FR-JA-02",
+      "description": "Trigger a simple JavaScript alert. • Preconditions: /javascript_alerts is loaded. • User Actions: • Click the “Click for JS Alert” button. • Expected Behavior: • The browser shall display a JavaScript alert dialog. (Exact text in the dialog is not visible in the HTML; only that the button is intended to show an alert.) • Validation / Error Handling: • Once dismissed by the user, any status may be reflected in the “Result:” area; specific text is not constrained.",
+      "preconditions": "/javascript_alerts is loaded. • User Actions: • Click the “Click for JS Alert” button. • Expected Behavior: • The browser shall display a JavaScript alert dialog. (Exact text in the dialog is not visible in the HTML; only that the button is intended to show an alert.) • Validation / Error Handling: • Once dismissed by the user, any status may be reflected in the “Result:” area; specific text is not constrained.",
+      "user_actions": [
+        "• Click the “Click for JS Alert” button. • Expected Behavior: • The browser shall display a JavaScript alert dialog. (Exact text in the dialog is not visible in the HTML; only that the button is intended to show an alert.) • Validation / Error Handling: • Once dismissed by the user, any status may be reflected in the “Result:” area; specific text is not constrained."
+      ],
+      "expected_behavior": [
+        "• The browser shall display a JavaScript alert dialog. (Exact text in the dialog is not visible in the HTML; only that the button is intended to show an alert.) • Validation / Error Handling: • Once dismissed by the user, any status may be reflected in the “Result:” area; specific text is not constrained."
+      ],
+      "validation_error_handling": []
+    },
+    {
+      "id": "FR-JA-03",
+      "description": "Trigger a confirm and a prompt dialog respectively. • Preconditions: /javascript_alerts is loaded. • User Actions: • Click “Click for JS Confirm”. • Click “Click for JS Prompt”. • Expected Behavior: • Clicking “Click for JS Confirm” shall display a JavaScript confirm dialog. • Clicking “Click for JS Prompt” shall display a JavaScript prompt dialog. • The “Result:” area may update to reflect user actions; specific text not constrained by source. • Validation / Error Handling: • Dialog handling (OK/Cancel/value) is governed by browser; the page should not throw additional errors. 3.3.8 Drag and Drop (/drag_and_drop) Source text is minimal: “Drag and Drop Powered by Elemental Selenium”.",
+      "preconditions": "/javascript_alerts is loaded. • User Actions: • Click “Click for JS Confirm”. • Click “Click for JS Prompt”. • Expected Behavior: • Clicking “Click for JS Confirm” shall display a JavaScript confirm dialog. • Clicking “Click for JS Prompt” shall display a JavaScript prompt dialog. • The “Result:” area may update to reflect user actions; specific text not constrained by source. • Validation / Error Handling: • Dialog handling (OK/Cancel/value) is governed by browser; the page should not throw additional errors. 3.3.8 Drag and Drop (/drag_and_drop) Source text is minimal: “Drag and Drop Powered by Elemental Selenium”.",
+      "user_actions": [
+        "• Click “Click for JS Confirm”. • Click “Click for JS Prompt”. • Expected Behavior: • Clicking “Click for JS Confirm” shall display a JavaScript confirm dialog. • Clicking “Click for JS Prompt” shall display a JavaScript prompt dialog. • The “Result:” area may update to reflect user actions; specific text not constrained by source. • Validation / Error Handling: • Dialog handling (OK/Cancel/value) is governed by browser; the page should not throw additional errors. 3.3.8 Drag and Drop (/drag_and_drop) Source text is minimal: “Drag and Drop Powered by Elemental Selenium”."
+      ],
+      "expected_behavior": [
+        "• Clicking “Click for JS Confirm” shall display a JavaScript confirm dialog. • Clicking “Click for JS Prompt” shall display a JavaScript prompt dialog. • The “Result:” area may update to reflect user actions; specific text not constrained by source. • Validation / Error Handling: • Dialog handling (OK/Cancel/value) is governed by browser; the page should not throw additional errors. 3.3.8 Drag and Drop (/drag_and_drop) Source text is minimal: “Drag and Drop Powered by Elemental Selenium”."
+      ],
+      "validation_error_handling": []
+    },
+    {
+      "id": "FR-DDP-01",
+      "description": "Display a drag-and-drop area with draggable targets. • Preconditions: User navigates to /drag_and_drop. • User Actions: • Load /drag_and_drop. • Expected Behavior: • The page shall include a region that visually suggests drag-and-drop functionality. • Validation / Error Handling: • Behavior beyond rendering (e.g., success state, swapped positions) is not specified in the snippet and is not constrained here. 3.3.9 Sortable Data Tables (/tables) Source text: Data tables with Example 1 and Example 2, containing Last Name, First Name, Due, Web Site, Action columns with multiple rows and “edit delete” actions.",
+      "preconditions": "User navigates to /drag_and_drop. • User Actions: • Load /drag_and_drop. • Expected Behavior: • The page shall include a region that visually suggests drag-and-drop functionality. • Validation / Error Handling: • Behavior beyond rendering (e.g., success state, swapped positions) is not specified in the snippet and is not constrained here. 3.3.9 Sortable Data Tables (/tables) Source text: Data tables with Example 1 and Example 2, containing Last Name, First Name, Due, Web Site, Action columns with multiple rows and “edit delete” actions.",
+      "user_actions": [
+        "• Load /drag_and_drop. • Expected Behavior: • The page shall include a region that visually suggests drag-and-drop functionality. • Validation / Error Handling: • Behavior beyond rendering (e.g., success state, swapped positions) is not specified in the snippet and is not constrained here. 3.3.9 Sortable Data Tables (/tables) Source text: Data tables with Example 1 and Example 2, containing Last Name, First Name, Due, Web Site, Action columns with multiple rows and “edit delete” actions."
+      ],
+      "expected_behavior": [
+        "• The page shall include a region that visually suggests drag-and-drop functionality. • Validation / Error Handling: • Behavior beyond rendering (e.g., success state, swapped positions) is not specified in the snippet and is not constrained here. 3.3.9 Sortable Data Tables (/tables) Source text: Data tables with Example 1 and Example 2, containing Last Name, First Name, Due, Web Site, Action columns with multiple rows and “edit delete” actions."
+      ],
+      "validation_error_handling": []
+    },
+    {
+      "id": "FR-TB-01",
+      "description": "Display at least two table examples with user data. • Preconditions: User navigates to /tables. • User Actions: • Load /tables. • Expected Behavior: • The page shall display heading “Data Tables”. • The page shall describe “Example 1” and “Example 2”. • Each example shall render a table with the following column headers: • Last Name • First Name • Due • Web Site • Action • Each table shall include at least the rows shown in the HTML snippet (Smith, Bach, Doe, Conway, etc.) with associated values. • Validation / Error Handling: • No validation; this is a static data display by default.",
+      "preconditions": "User navigates to /tables. • User Actions: • Load /tables. • Expected Behavior: • The page shall display heading “Data Tables”. • The page shall describe “Example 1” and “Example 2”. • Each example shall render a table with the following column headers: • Last Name • First Name • Due • Web Site • Action • Each table shall include at least the rows shown in the HTML snippet (Smith, Bach, Doe, Conway, etc.) with associated values. • Validation / Error Handling: • No validation; this is a static data display by default.",
+      "user_actions": [
+        "• Load /tables. • Expected Behavior: • The page shall display heading “Data Tables”. • The page shall describe “Example 1” and “Example 2”. • Each example shall render a table with the following column headers: • Last Name • First Name • Due • Web Site • Action • Each table shall include at least the rows shown in the HTML snippet (Smith, Bach, Doe, Conway, etc.) with associated values. • Validation / Error Handling: • No validation; this is a static data display by default."
+      ],
+      "expected_behavior": [
+        "• The page shall display heading “Data Tables”. • The page shall describe “Example 1” and “Example 2”. • Each example shall render a table with the following column headers: • Last Name • First Name • Due • Web Site • Action • Each table shall include at least the rows shown in the HTML snippet (Smith, Bach, Doe, Conway, etc.) with associated values. • Validation / Error Handling: • No validation; this is a static data display by default."
+      ],
+      "validation_error_handling": []
+    },
+    {
+      "id": "FR-NM-01",
+      "description": "Display a notification message above the heading. • Preconditions: User navigates to /notification_message_rendered. • User Actions: • Load /notification_message_rendered. • Expected Behavior: • The page shall display heading “Notification Message”. • The page shall display a notification message above the heading, describing an outcome such as “Action successful” or “Action unsuccessful, please try again” (examples given). • Validation / Error Handling: • The message content may vary; only that a message is shown is required.",
+      "preconditions": "User navigates to /notification_message_rendered. • User Actions: • Load /notification_message_rendered. • Expected Behavior: • The page shall display heading “Notification Message”. • The page shall display a notification message above the heading, describing an outcome such as “Action successful” or “Action unsuccessful, please try again” (examples given). • Validation / Error Handling: • The message content may vary; only that a message is shown is required.",
+      "user_actions": [
+        "• Load /notification_message_rendered. • Expected Behavior: • The page shall display heading “Notification Message”. • The page shall display a notification message above the heading, describing an outcome such as “Action successful” or “Action unsuccessful, please try again” (examples given). • Validation / Error Handling: • The message content may vary; only that a message is shown is required."
+      ],
+      "expected_behavior": [
+        "• The page shall display heading “Notification Message”. • The page shall display a notification message above the heading, describing an outcome such as “Action successful” or “Action unsuccessful, please try again” (examples given). • Validation / Error Handling: • The message content may vary; only that a message is shown is required."
+      ],
+      "validation_error_handling": []
+    },
+    {
+      "id": "FR-NM-02",
+      "description": "Allow the user to load a new notification message. • Preconditions: /notification_message_rendered is loaded. • User Actions: • Click the link labeled “Click here to load a new message.” • Expected Behavior: • On each click, the system shall display a new notification message (text potentially different from previous message). • Validation / Error Handling: • No explicit error behavior is described if a new message cannot be loaded; the site should not crash or produce visible runtime errors. 3.3.11 Entry Ad (/entry_ad) Source text: “Displays an ad on page load. If closed, it will not appear on subsequent page loads. To re-enable it, click here. Close.”",
+      "preconditions": "/notification_message_rendered is loaded. • User Actions: • Click the link labeled “Click here to load a new message.” • Expected Behavior: • On each click, the system shall display a new notification message (text potentially different from previous message). • Validation / Error Handling: • No explicit error behavior is described if a new message cannot be loaded; the site should not crash or produce visible runtime errors. 3.3.11 Entry Ad (/entry_ad) Source text: “Displays an ad on page load. If closed, it will not appear on subsequent page loads. To re-enable it, click here. Close.”",
+      "user_actions": [
+        "• Click the link labeled “Click here to load a new message.” • Expected Behavior: • On each click, the system shall display a new notification message (text potentially different from previous message). • Validation / Error Handling: • No explicit error behavior is described if a new message cannot be loaded; the site should not crash or produce visible runtime errors. 3.3.11 Entry Ad (/entry_ad) Source text: “Displays an ad on page load. If closed, it will not appear on subsequent page loads. To re-enable it, click here. Close.”"
+      ],
+      "expected_behavior": [
+        "• On each click, the system shall display a new notification message (text potentially different from previous message). • Validation / Error Handling: • No explicit error behavior is described if a new message cannot be loaded; the site should not crash or produce visible runtime errors. 3.3.11 Entry Ad (/entry_ad) Source text: “Displays an ad on page load. If closed, it will not appear on subsequent page loads. To re-enable it, click here. Close.”"
+      ],
+      "validation_error_handling": []
+    },
+    {
+      "id": "FR-EA-01",
+      "description": "Automatically display an advertisement modal when the page loads. • Preconditions: User navigates to /entry_ad for the first time or when the ad is enabled. • User Actions: • Load /entry_ad. • Expected Behavior: • On page load, the system shall display an advertisement (modal or overlay) on the page. • Validation / Error Handling: • The ad shall be clearly distinguishable from the background content.",
+      "preconditions": "User navigates to /entry_ad for the first time or when the ad is enabled. • User Actions: • Load /entry_ad. • Expected Behavior: • On page load, the system shall display an advertisement (modal or overlay) on the page. • Validation / Error Handling: • The ad shall be clearly distinguishable from the background content.",
+      "user_actions": [
+        "• Load /entry_ad. • Expected Behavior: • On page load, the system shall display an advertisement (modal or overlay) on the page. • Validation / Error Handling: • The ad shall be clearly distinguishable from the background content."
+      ],
+      "expected_behavior": [
+        "• On page load, the system shall display an advertisement (modal or overlay) on the page. • Validation / Error Handling: • The ad shall be clearly distinguishable from the background content."
+      ],
+      "validation_error_handling": []
+    },
+    {
+      "id": "FR-EA-02",
+      "description": "Allow the user to close the ad and suppress it on subsequent page loads. • Preconditions: Ad is visible on /entry_ad. • User Actions: • Click the “Close” control associated with the ad. • Reload or revisit /entry_ad. • Expected Behavior: • The ad shall be dismissed from view once “Close” is clicked. • On subsequent page loads, the ad shall not appear (as long as the setting remains active). • Validation / Error Handling: • No error messages are required; ad simply does not show again.",
+      "preconditions": "Ad is visible on /entry_ad. • User Actions: • Click the “Close” control associated with the ad. • Reload or revisit /entry_ad. • Expected Behavior: • The ad shall be dismissed from view once “Close” is clicked. • On subsequent page loads, the ad shall not appear (as long as the setting remains active). • Validation / Error Handling: • No error messages are required; ad simply does not show again.",
+      "user_actions": [
+        "• Click the “Close” control associated with the ad. • Reload or revisit /entry_ad. • Expected Behavior: • The ad shall be dismissed from view once “Close” is clicked. • On subsequent page loads, the ad shall not appear (as long as the setting remains active). • Validation / Error Handling: • No error messages are required; ad simply does not show again."
+      ],
+      "expected_behavior": [
+        "• The ad shall be dismissed from view once “Close” is clicked. • On subsequent page loads, the ad shall not appear (as long as the setting remains active). • Validation / Error Handling: • No error messages are required; ad simply does not show again."
+      ],
+      "validation_error_handling": []
+    },
+    {
+      "id": "FR-EA-03",
+      "description": "Allow the user to re-enable the ad. • Preconditions: • Ad has been previously closed and is not currently shown. • User Actions: • Click the link or control labeled “click here” associated with “To re-enable it, click here.” • Expected Behavior: • After re-enabling, subsequent visits to /entry_ad shall again display the ad on page load. • Validation / Error Handling: • No explicit error handling is described. 3.3.12 Typos (/typos) Source text: “This example demonstrates",
+      "preconditions": "• Ad has been previously closed and is not currently shown. • User Actions: • Click the link or control labeled “click here” associated with “To re-enable it, click here.” • Expected Behavior: • After re-enabling, subsequent visits to /entry_ad shall again display the ad on page load. • Validation / Error Handling: • No explicit error handling is described. 3.3.12 Typos (/typos) Source text: “This example demonstrates",
+      "user_actions": [
+        "• Click the link or control labeled “click here” associated with “To re-enable it, click here.” • Expected Behavior: • After re-enabling, subsequent visits to /entry_ad shall again display the ad on page load. • Validation / Error Handling: • No explicit error handling is described. 3.3.12 Typos (/typos) Source text: “This example demonstrates"
+      ],
+      "expected_behavior": [
+        "• After re-enabling, subsequent visits to /entry_ad shall again display the ad on page load. • Validation / Error Handling: • No explicit error handling is described. 3.3.12 Typos (/typos) Source text: “This example demonstrates"
+      ],
+      "validation_error_handling": []
+    },
+    {
+      "id": "FR-TY-01",
+      "description": "Randomly include or exclude a typo in the displayed text on page load. • Preconditions: User navigates to /typos. • User Actions: • Load /typos. • Optionally refresh the page multiple times. • Expected Behavior: • The page shall display descriptive text explaining that a typo may appear randomly. • On some page loads, at least one word or punctuation shall be incorrect (e.g., “won,t”). • On other loads, the text may render without such typo. • Validation / Error Handling: • There is no validation or error message; randomness is the core behavior. 3.3.13 Add/Remove Elements (/add_remove_elements/) Source text: “Add/Remove Elements Add Element Powered by Elemental Selenium”.",
+      "preconditions": "User navigates to /typos. • User Actions: • Load /typos. • Optionally refresh the page multiple times. • Expected Behavior: • The page shall display descriptive text explaining that a typo may appear randomly. • On some page loads, at least one word or punctuation shall be incorrect (e.g., “won,t”). • On other loads, the text may render without such typo. • Validation / Error Handling: • There is no validation or error message; randomness is the core behavior. 3.3.13 Add/Remove Elements (/add_remove_elements/) Source text: “Add/Remove Elements Add Element Powered by Elemental Selenium”.",
+      "user_actions": [
+        "• Load /typos. • Optionally refresh the page multiple times. • Expected Behavior: • The page shall display descriptive text explaining that a typo may appear randomly. • On some page loads, at least one word or punctuation shall be incorrect (e.g., “won,t”). • On other loads, the text may render without such typo. • Validation / Error Handling: • There is no validation or error message; randomness is the core behavior. 3.3.13 Add/Remove Elements (/add_remove_elements/) Source text: “Add/Remove Elements Add Element Powered by Elemental Selenium”."
+      ],
+      "expected_behavior": [
+        "• The page shall display descriptive text explaining that a typo may appear randomly. • On some page loads, at least one word or punctuation shall be incorrect (e.g., “won,t”). • On other loads, the text may render without such typo. • Validation / Error Handling: • There is no validation or error message; randomness is the core behavior. 3.3.13 Add/Remove Elements (/add_remove_elements/) Source text: “Add/Remove Elements Add Element Powered by Elemental Selenium”."
+      ],
+      "validation_error_handling": []
+    },
+    {
+      "id": "FR-ARE-01",
+      "description": "Render a button for dynamically adding elements. • Preconditions: User navigates to /add_remove_elements/. • User Actions: • Load /add_remove_elements/. • Expected Behavior: • The page shall display heading “Add/Remove Elements”. • The page shall display a button labeled “Add Element”. • Validation / Error Handling: • No validation at initial load.",
+      "preconditions": "User navigates to /add_remove_elements/. • User Actions: • Load /add_remove_elements/. • Expected Behavior: • The page shall display heading “Add/Remove Elements”. • The page shall display a button labeled “Add Element”. • Validation / Error Handling: • No validation at initial load.",
+      "user_actions": [
+        "• Load /add_remove_elements/. • Expected Behavior: • The page shall display heading “Add/Remove Elements”. • The page shall display a button labeled “Add Element”. • Validation / Error Handling: • No validation at initial load."
+      ],
+      "expected_behavior": [
+        "• The page shall display heading “Add/Remove Elements”. • The page shall display a button labeled “Add Element”. • Validation / Error Handling: • No validation at initial load."
+      ],
+      "validation_error_handling": []
+    },
+    {
+      "id": "FR-ARE-02",
+      "description": "Add a new element to the page when the “Add Element” button is clicked. • Preconditions: /add_remove_elements/ is loaded. • User Actions: • Click “Add Element”. • Expected Behavior: • On each click, the system shall add a new button or UI element (commonly “Delete” in this example, although label not shown in snippet; exact label is not constrained). • Validation / Error Handling: • No errors are expected; the system shall allow multiple additions.",
+      "preconditions": "/add_remove_elements/ is loaded. • User Actions: • Click “Add Element”. • Expected Behavior: • On each click, the system shall add a new button or UI element (commonly “Delete” in this example, although label not shown in snippet; exact label is not constrained). • Validation / Error Handling: • No errors are expected; the system shall allow multiple additions.",
+      "user_actions": [
+        "• Click “Add Element”. • Expected Behavior: • On each click, the system shall add a new button or UI element (commonly “Delete” in this example, although label not shown in snippet; exact label is not constrained). • Validation / Error Handling: • No errors are expected; the system shall allow multiple additions."
+      ],
+      "expected_behavior": [
+        "• On each click, the system shall add a new button or UI element (commonly “Delete” in this example, although label not shown in snippet; exact label is not constrained). • Validation / Error Handling: • No errors are expected; the system shall allow multiple additions."
+      ],
+      "validation_error_handling": []
+    },
+    {
+      "id": "FR-ARE-03",
+      "description": "Allow removal of dynamically added elements. • Preconditions: At least one dynamically added element is present. • User Actions: • Click the control associated with each dynamically added element (commonly a Delete button). • Expected Behavior: • The clicked element shall be removed from the DOM and no longer be visible. • Validation / Error Handling: • No error message is necessary. 3.3.14 Disappearing Elements (/disappearing_elements) Source text: “This example demonstrates when elements on a page change by disappearing/reappearing on each page load.”",
+      "preconditions": "At least one dynamically added element is present. • User Actions: • Click the control associated with each dynamically added element (commonly a Delete button). • Expected Behavior: • The clicked element shall be removed from the DOM and no longer be visible. • Validation / Error Handling: • No error message is necessary. 3.3.14 Disappearing Elements (/disappearing_elements) Source text: “This example demonstrates when elements on a page change by disappearing/reappearing on each page load.”",
+      "user_actions": [
+        "• Click the control associated with each dynamically added element (commonly a Delete button). • Expected Behavior: • The clicked element shall be removed from the DOM and no longer be visible. • Validation / Error Handling: • No error message is necessary. 3.3.14 Disappearing Elements (/disappearing_elements) Source text: “This example demonstrates when elements on a page change by disappearing/reappearing on each page load.”"
+      ],
+      "expected_behavior": [
+        "• The clicked element shall be removed from the DOM and no longer be visible. • Validation / Error Handling: • No error message is necessary. 3.3.14 Disappearing Elements (/disappearing_elements) Source text: “This example demonstrates when elements on a page change by disappearing/reappearing on each page load.”"
+      ],
+      "validation_error_handling": []
+    },
+    {
+      "id": "FR-DE-01",
+      "description": "On each page load, certain page elements may appear or disappear. • Preconditions: User navigates to /disappearing_elements. • User Actions: • Load the page multiple times (including refresh). • Expected Behavior: • The page shall display descriptive text explaining elements may disappear/reappear on each load. • On some loads, certain menu items or elements shall be visible; on other loads, at least one of them shall not be present. • Validation / Error Handling: • No error message is required; absence/presence is by design. 3.3.15 Hovers (/hovers) Source text: “Hovers – Hover over the image for additional information – name: user1 / View profile, etc.”",
+      "preconditions": "User navigates to /disappearing_elements. • User Actions: • Load the page multiple times (including refresh). • Expected Behavior: • The page shall display descriptive text explaining elements may disappear/reappear on each load. • On some loads, certain menu items or elements shall be visible; on other loads, at least one of them shall not be present. • Validation / Error Handling: • No error message is required; absence/presence is by design. 3.3.15 Hovers (/hovers) Source text: “Hovers – Hover over the image for additional information – name: user1 / View profile, etc.”",
+      "user_actions": [
+        "• Load the page multiple times (including refresh). • Expected Behavior: • The page shall display descriptive text explaining elements may disappear/reappear on each load. • On some loads, certain menu items or elements shall be visible; on other loads, at least one of them shall not be present. • Validation / Error Handling: • No error message is required; absence/presence is by design. 3.3.15 Hovers (/hovers) Source text: “Hovers – Hover over the image for additional information – name: user1 / View profile, etc.”"
+      ],
+      "expected_behavior": [
+        "• The page shall display descriptive text explaining elements may disappear/reappear on each load. • On some loads, certain menu items or elements shall be visible; on other loads, at least one of them shall not be present. • Validation / Error Handling: • No error message is required; absence/presence is by design. 3.3.15 Hovers (/hovers) Source text: “Hovers – Hover over the image for additional information – name: user1 / View profile, etc.”"
+      ],
+      "validation_error_handling": []
+    },
+    {
+      "id": "FR-HV-02",
+      "description": "Reveal user details when hovering over each image. • Preconditions: /hovers loaded, images visible. • User Actions: • Move the mouse pointer over an image. • Expected Behavior: • While hovering over an image, the corresponding user’s name and “View profile” link shall be visible. • When the mouse leaves the image area, the details may be hidden again. • Validation / Error Handling: • No error messages; purely UI behavior. 3.4 Other Example Modules (Concise Functional Requirements) For completeness, the following modules are described with concise but testable requirements, based on their descriptive text. 3.4.1 A/B Test (/abtest) •",
+      "preconditions": "/hovers loaded, images visible. • User Actions: • Move the mouse pointer over an image. • Expected Behavior: • While hovering over an image, the corresponding user’s name and “View profile” link shall be visible. • When the mouse leaves the image area, the details may be hidden again. • Validation / Error Handling: • No error messages; purely UI behavior. 3.4 Other Example Modules (Concise Functional Requirements) For completeness, the following modules are described with concise but testable requirements, based on their descriptive text. 3.4.1 A/B Test (/abtest) •",
+      "user_actions": [
+        "• Move the mouse pointer over an image. • Expected Behavior: • While hovering over an image, the corresponding user’s name and “View profile” link shall be visible. • When the mouse leaves the image area, the details may be hidden again. • Validation / Error Handling: • No error messages; purely UI behavior. 3.4 Other Example Modules (Concise Functional Requirements) For completeness, the following modules are described with concise but testable requirements, based on their descriptive text. 3.4.1 A/B Test (/abtest) •"
+      ],
+      "expected_behavior": [
+        "• While hovering over an image, the corresponding user’s name and “View profile” link shall be visible. • When the mouse leaves the image area, the details may be hidden again. • Validation / Error Handling: • No error messages; purely UI behavior. 3.4 Other Example Modules (Concise Functional Requirements) For completeness, the following modules are described with concise but testable requirements, based on their descriptive text. 3.4.1 A/B Test (/abtest) •"
+      ],
+      "validation_error_handling": []
+    }
+  ]
+}

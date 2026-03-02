@@ -1,0 +1,58 @@
+{
+    "status": "success",
+    "query": "Error Handling",
+    "total_matches": 3,
+    "results": [
+        {
+            "id": "REQ-001",
+            "text": "",
+            "url": "https://example.com",
+            "actions": [
+                {
+                    "selector": "body",
+                    "action": "noop"
+                }
+            ],
+            "assertions": [
+                {
+                    "selector": "body",
+                    "assertion": "exists"
+                }
+            ]
+        },
+        {
+            "id": "REQ-002",
+            "text": "",
+            "url": "https://example.com",
+            "actions": [
+                {
+                    "selector": "body",
+                    "action": "noop"
+                }
+            ],
+            "assertions": [
+                {
+                    "selector": "body",
+                    "assertion": "exists"
+                }
+            ]
+        },
+        {
+            "id": "REQ-003",
+            "text": "",
+            "url": "https://example.com",
+            "actions": [
+                {
+                    "selector": "body",
+                    "action": "noop"
+                }
+            ],
+            "assertions": [
+                {
+                    "selector": "body",
+                    "assertion": "exists"
+                }
+            ]
+        }
+    ]
+}

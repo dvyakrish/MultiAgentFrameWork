@@ -1,0 +1,156 @@
+{
+  "final_summary": {
+    "attempt": 5,
+    "timestamp": "2026-03-03 00:06:18.285381",
+    "total_requirements": 5,
+    "covered_requirements": 3,
+    "coverage_percent": 60.0,
+    "hallucinations_count": 0,
+    "missing_count": 2,
+    "weak_assertions_count": 0,
+    "edge_cases_count": 0
+  },
+  "attempts": [
+    {
+      "summary": {
+        "attempt": 1,
+        "timestamp": "2026-03-03 00:06:17.492386",
+        "total_requirements": 5,
+        "covered_requirements": 3,
+        "coverage_percent": 60.0,
+        "hallucinations_count": 0,
+        "missing_count": 2,
+        "weak_assertions_count": 0,
+        "edge_cases_count": 0
+      },
+      "details": {
+        "hallucinations": [],
+        "missing": [
+          {
+            "requirement_id": "NFR-UX-03",
+            "issue": "Missing Playwright test"
+          },
+          {
+            "requirement_id": "NFR-R-01",
+            "issue": "Missing Playwright test"
+          }
+        ],
+        "weak_assertions": [],
+        "edge_cases": []
+      }
+    },
+    {
+      "summary": {
+        "attempt": 2,
+        "timestamp": "2026-03-03 00:06:17.688869",
+        "total_requirements": 5,
+        "covered_requirements": 3,
+        "coverage_percent": 60.0,
+        "hallucinations_count": 0,
+        "missing_count": 2,
+        "weak_assertions_count": 0,
+        "edge_cases_count": 0
+      },
+      "details": {
+        "hallucinations": [],
+        "missing": [
+          {
+            "requirement_id": "NFR-UX-03",
+            "issue": "Missing Playwright test"
+          },
+          {
+            "requirement_id": "NFR-R-01",
+            "issue": "Missing Playwright test"
+          }
+        ],
+        "weak_assertions": [],
+        "edge_cases": []
+      }
+    },
+    {
+      "summary": {
+        "attempt": 3,
+        "timestamp": "2026-03-03 00:06:17.915124",
+        "total_requirements": 5,
+        "covered_requirements": 3,
+        "coverage_percent": 60.0,
+        "hallucinations_count": 0,
+        "missing_count": 2,
+        "weak_assertions_count": 0,
+        "edge_cases_count": 0
+      },
+      "details": {
+        "hallucinations": [],
+        "missing": [
+          {
+            "requirement_id": "NFR-UX-03",
+            "issue": "Missing Playwright test"
+          },
+          {
+            "requirement_id": "NFR-R-01",
+            "issue": "Missing Playwright test"
+          }
+        ],
+        "weak_assertions": [],
+        "edge_cases": []
+      }
+    },
+    {
+      "summary": {
+        "attempt": 4,
+        "timestamp": "2026-03-03 00:06:18.143491",
+        "total_requirements": 5,
+        "covered_requirements": 3,
+        "coverage_percent": 60.0,
+        "hallucinations_count": 0,
+        "missing_count": 2,
+        "weak_assertions_count": 0,
+        "edge_cases_count": 0
+      },
+      "details": {
+        "hallucinations": [],
+        "missing": [
+          {
+            "requirement_id": "NFR-UX-03",
+            "issue": "Missing Playwright test"
+          },
+          {
+            "requirement_id": "NFR-R-01",
+            "issue": "Missing Playwright test"
+          }
+        ],
+        "weak_assertions": [],
+        "edge_cases": []
+      }
+    },
+    {
+      "summary": {
+        "attempt": 5,
+        "timestamp": "2026-03-03 00:06:18.285381",
+        "total_requirements": 5,
+        "covered_requirements": 3,
+        "coverage_percent": 60.0,
+        "hallucinations_count": 0,
+        "missing_count": 2,
+        "weak_assertions_count": 0,
+        "edge_cases_count": 0
+      },
+      "details": {
+        "hallucinations": [],
+        "missing": [
+          {
+            "requirement_id": "NFR-UX-03",
+            "issue": "Missing Playwright test"
+          },
+          {
+            "requirement_id": "NFR-R-01",
+            "issue": "Missing Playwright test"
+          }
+        ],
+        "weak_assertions": [],
+        "edge_cases": []
+      }
+    }
+  ],
+  "status": "FAILED"
+}

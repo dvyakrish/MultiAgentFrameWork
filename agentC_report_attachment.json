@@ -1,0 +1,35 @@
+{
+  "final_summary": {
+    "attempt": 1,
+    "timestamp": "2026-03-03 00:12:05.781407",
+    "total_requirements": 5,
+    "covered_requirements": 5,
+    "coverage_percent": 100.0,
+    "hallucinations_count": 0,
+    "missing_count": 0,
+    "weak_assertions_count": 0,
+    "edge_cases_count": 0
+  },
+  "attempts": [
+    {
+      "summary": {
+        "attempt": 1,
+        "timestamp": "2026-03-03 00:12:05.781407",
+        "total_requirements": 5,
+        "covered_requirements": 5,
+        "coverage_percent": 100.0,
+        "hallucinations_count": 0,
+        "missing_count": 0,
+        "weak_assertions_count": 0,
+        "edge_cases_count": 0
+      },
+      "details": {
+        "hallucinations": [],
+        "missing": [],
+        "weak_assertions": [],
+        "edge_cases": []
+      }
+    }
+  ],
+  "status": "PASSED"
+}

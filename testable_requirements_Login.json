@@ -1,0 +1,137 @@
+{
+  "query": "login",
+  "count": 5,
+  "requirements": [
+    {
+      "id": "FR-FA-01",
+      "requirement": [
+        {
+          "id": "FR-FA-01-TC001",
+          "actions": [
+            {
+              "step": "Load /login."
+            }
+          ],
+          "assertions": [
+            {
+              "check": "The page shall display a heading indicating it is a “Login Page”."
+            },
+            {
+              "check": "The page shall display an input field labeled “Username”."
+            },
+            {
+              "check": "The page shall display an input field labeled “Password”."
+            },
+            {
+              "check": "The page shall display a “Login” button."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FR-FA-02",
+      "requirement": [
+        {
+          "id": "FR-FA-02-TC001",
+          "actions": [
+            {
+              "step": "Enter “tomsmith” in the Username field."
+            },
+            {
+              "step": "Enter “SuperSecretPassword!” in the Password field."
+            },
+            {
+              "step": "Click the “Login” button."
+            }
+          ],
+          "assertions": [
+            {
+              "check": "The system shall authenticate the user as successful when the username"
+            },
+            {
+              "check": "is “tomsmith” and password is “SuperSecretPassword!”."
+            },
+            {
+              "check": "Upon success, the system shall navigate to a “secure area” page (e.g., via"
+            },
+            {
+              "check": "URL change /secure or equivalent) that indicates successful login. (The"
+            },
+            {
+              "check": "exact text on that page is inferred only as “secure area” from the source"
+            },
+            {
+              "check": "and is not otherwise constrained.)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FR-CB-02",
+      "requirement": [
+        {
+          "id": "FR-CB-02-TC001",
+          "actions": [
+            {
+              "step": "Click a checkbox."
+            }
+          ],
+          "assertions": [
+            {
+              "check": "On click, the target checkbox shall toggle its checked/unchecked state"
+            },
+            {
+              "check": "according to browser default behavior."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FR-FA-03",
+      "requirement": [
+        {
+          "id": "FR-FA-03-TC001",
+          "actions": [
+            {
+              "step": "Enter any username and/or password combination other than the known"
+            },
+            {
+              "step": "valid tomsmith / SuperSecretPassword!."
+            },
+            {
+              "step": "Click the “Login” button."
+            }
+          ],
+          "assertions": [
+            {
+              "check": "The system shall display an error message indicating that the information"
+            },
+            {
+              "check": "is wrong."
+            },
+            {
+              "check": "The system shall not navigate to the secure area page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FR-FP-01",
+      "requirement": [
+        {
+          "id": "FR-FP-01-TC001",
+          "actions": [],
+          "assertions": [
+            {
+              "check": "Verify expected behavior"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,495 @@
+{
+  "query": "Error Handling",
+  "count": 20,
+  "requirements": [
+    {
+      "id": "FR-SC-01",
+      "requirement": [
+        {
+          "id": "FR-SC-01-TC001",
+          "actions": [],
+          "assertions": [
+            {
+              "check": "Verify expected behavior"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FR-NM-01",
+      "requirement": [
+        {
+          "id": "FR-NM-01-TC001",
+          "actions": [
+            {
+              "step": "Load /notification_message_rendered."
+            }
+          ],
+          "assertions": [
+            {
+              "check": "The page shall display heading “Notification Message”."
+            },
+            {
+              "check": "The page shall display a notification message above the heading,"
+            },
+            {
+              "check": "describing an outcome such as “Action successful” or “Action"
+            },
+            {
+              "check": "unsuccessful, please try again” (examples given)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NFR-UX-03",
+      "requirement": [
+        {
+          "id": "NFR-UX-03-TC001",
+          "actions": [],
+          "assertions": [
+            {
+              "check": "Verify expected behavior"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FR-FA-03",
+      "requirement": [
+        {
+          "id": "FR-FA-03-TC001",
+          "actions": [
+            {
+              "step": "Enter any username and/or password combination other than the known"
+            },
+            {
+              "step": "valid tomsmith / SuperSecretPassword!."
+            },
+            {
+              "step": "Click the “Login” button."
+            }
+          ],
+          "assertions": [
+            {
+              "check": "The system shall display an error message indicating that the information"
+            },
+            {
+              "check": "is wrong."
+            },
+            {
+              "check": "The system shall not navigate to the secure area page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NFR-R-01",
+      "requirement": [
+        {
+          "id": "NFR-R-01-TC001",
+          "actions": [],
+          "assertions": [
+            {
+              "check": "Verify expected behavior"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FR-TY-01",
+      "requirement": [
+        {
+          "id": "FR-TY-01-TC001",
+          "actions": [
+            {
+              "step": "Load /typos."
+            },
+            {
+              "step": "Optionally refresh the page multiple times."
+            }
+          ],
+          "assertions": [
+            {
+              "check": "The page shall display descriptive text explaining that a typo may appear"
+            },
+            {
+              "check": "randomly."
+            },
+            {
+              "check": "On some page loads, at least one word or punctuation shall be incorrect"
+            },
+            {
+              "check": "(e.g., “won,t”)."
+            },
+            {
+              "check": "On other loads, the text may render without such typo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FR-UP-02",
+      "requirement": [
+        {
+          "id": "FR-UP-02-TC001",
+          "actions": [
+            {
+              "step": "Click the “Upload” button."
+            }
+          ],
+          "assertions": [
+            {
+              "check": "The system shall accept the selected file and navigate to or update the"
+            },
+            {
+              "check": "page to reflect that the file has been uploaded (confirmation text behavior"
+            },
+            {
+              "check": "is inferred from typical uploader patterns but not explicitly described in"
+            },
+            {
+              "check": "the snippet; only that user is instructed to click upload)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FR-JA-03",
+      "requirement": [
+        {
+          "id": "FR-JA-03-TC001",
+          "actions": [
+            {
+              "step": "Click “Click for JS Confirm”."
+            },
+            {
+              "step": "Click “Click for JS Prompt”."
+            }
+          ],
+          "assertions": [
+            {
+              "check": "Clicking “Click for JS Confirm” shall display a JavaScript confirm dialog."
+            },
+            {
+              "check": "Clicking “Click for JS Prompt” shall display a JavaScript prompt dialog."
+            },
+            {
+              "check": "The “Result:” area may update to reflect user actions; specific text not"
+            },
+            {
+              "check": "constrained by source."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FR-EA-03",
+      "requirement": [
+        {
+          "id": "FR-EA-03-TC001",
+          "actions": [
+            {
+              "step": "Click the link or control labeled “click here” associated with “To re"
+            },
+            {
+              "step": "enable"
+            },
+            {
+              "step": "it, click here.”"
+            }
+          ],
+          "assertions": [
+            {
+              "check": "After re"
+            },
+            {
+              "check": "enabling, subsequent visits to /entry_ad shall again display the ad"
+            },
+            {
+              "check": "on page load."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FR-JA-02",
+      "requirement": [
+        {
+          "id": "FR-JA-02-TC001",
+          "actions": [
+            {
+              "step": "Click the “Click for JS Alert” button."
+            }
+          ],
+          "assertions": [
+            {
+              "check": "The browser shall display a JavaScript alert dialog. (Exact text in the dialog"
+            },
+            {
+              "check": "is not visible in the HTML; only that the button is intended to show an"
+            },
+            {
+              "check": "alert.)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FR-JA-01",
+      "requirement": [
+        {
+          "id": "FR-JA-01-TC001",
+          "actions": [
+            {
+              "step": "Load /javascript_alerts."
+            }
+          ],
+          "assertions": [
+            {
+              "check": "The page shall display heading “JavaScript Alerts”."
+            },
+            {
+              "check": "The page shall display three clickable controls, labeled:"
+            },
+            {
+              "check": "“Click for JS Alert”"
+            },
+            {
+              "check": "“Click for JS Confirm”"
+            },
+            {
+              "check": "“Click for JS Prompt”"
+            },
+            {
+              "check": "The page shall display a “Result:” label where outcome text may appear."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FR-DC-01",
+      "requirement": [
+        {
+          "id": "FR-DC-01-TC001",
+          "actions": [
+            {
+              "step": "Load /dynamic_controls."
+            }
+          ],
+          "assertions": [
+            {
+              "check": "The page shall display descriptive text explaining that elements are"
+            },
+            {
+              "check": "changed asynchronously."
+            },
+            {
+              "check": "The page shall display at least one control (such as a checkbox or input"
+            },
+            {
+              "check": "field) that may be dynamically enabled, disabled, added, or removed after"
+            },
+            {
+              "check": "user actions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FR-ARE-02",
+      "requirement": [
+        {
+          "id": "FR-ARE-02-TC001",
+          "actions": [
+            {
+              "step": "Click “Add Element”."
+            }
+          ],
+          "assertions": [
+            {
+              "check": "On each click, the system shall add a new button or UI element"
+            },
+            {
+              "check": "(commonly “Delete” in this example, although label not shown in snippet;"
+            },
+            {
+              "check": "exact label is not constrained)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FR-DD-01",
+      "requirement": [
+        {
+          "id": "FR-DD-01-TC001",
+          "actions": [
+            {
+              "step": "Load /dropdown."
+            }
+          ],
+          "assertions": [
+            {
+              "check": "The page shall display a descriptive heading “Dropdown List”."
+            },
+            {
+              "check": "The page shall present a dropdown (select element) with a default prompt"
+            },
+            {
+              "check": "“Please select an option” or equivalent text."
+            },
+            {
+              "check": "The dropdown shall include at least “Option 1” and “Option 2” as"
+            },
+            {
+              "check": "selectable options."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FR-DDP-01",
+      "requirement": [
+        {
+          "id": "FR-DDP-01-TC001",
+          "actions": [
+            {
+              "step": "Load /drag_and_drop."
+            }
+          ],
+          "assertions": [
+            {
+              "check": "The page shall include a region that visually suggests drag"
+            },
+            {
+              "check": "and"
+            },
+            {
+              "check": "drop"
+            },
+            {
+              "check": "functionality."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NFR-U-02",
+      "requirement": [
+        {
+          "id": "NFR-U-02-TC001",
+          "actions": [],
+          "assertions": [
+            {
+              "check": "Verify expected behavior"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "NFR-R-02",
+      "requirement": [
+        {
+          "id": "NFR-R-02-TC001",
+          "actions": [],
+          "assertions": [
+            {
+              "check": "Verify expected behavior"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FR-CD-02",
+      "requirement": [
+        {
+          "id": "FR-CD-02-TC001",
+          "actions": [],
+          "assertions": [
+            {
+              "check": "Verify expected behavior"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FR-CB-01",
+      "requirement": [
+        {
+          "id": "FR-CB-01-TC001",
+          "actions": [
+            {
+              "step": "Load /checkboxes."
+            }
+          ],
+          "assertions": [
+            {
+              "check": "The page shall display at least two checkbox input controls, labeled"
+            },
+            {
+              "check": "“checkbox 1” and “checkbox 2” or equivalent nearby text."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "FR-FA-02",
+      "requirement": [
+        {
+          "id": "FR-FA-02-TC001",
+          "actions": [
+            {
+              "step": "Enter “tomsmith” in the Username field."
+            },
+            {
+              "step": "Enter “SuperSecretPassword!” in the Password field."
+            },
+            {
+              "step": "Click the “Login” button."
+            }
+          ],
+          "assertions": [
+            {
+              "check": "The system shall authenticate the user as successful when the username"
+            },
+            {
+              "check": "is “tomsmith” and password is “SuperSecretPassword!”."
+            },
+            {
+              "check": "Upon success, the system shall navigate to a “secure area” page (e.g., via"
+            },
+            {
+              "check": "URL change /secure or equivalent) that indicates successful login. (The"
+            },
+            {
+              "check": "exact text on that page is inferred only as “secure area” from the source"
+            },
+            {
+              "check": "and is not otherwise constrained.)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
