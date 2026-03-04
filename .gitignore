@@ -41,6 +41,7 @@ bld/
 # Visual Studio 2017 auto generated files
 Generated\ Files/
 
+'
 # MSTest test Results
 [Tt]est[Rr]esult*/
 [Bb]uild[Ll]og.*
@@ -354,6 +355,7 @@ ASALocalRun/
 healthchecksdb
 
 # Backup folder for Package Reference Convert tool in Visual Studio 2017
+
 MigrationBackup/
 
 # Ionide (cross platform F# VS Code tools) working folder
